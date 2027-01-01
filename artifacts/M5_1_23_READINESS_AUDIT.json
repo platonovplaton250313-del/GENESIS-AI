@@ -1,0 +1,90 @@
+{
+  "benchmark_suite": null,
+  "blocked_checks": 5,
+  "checks": [
+    {
+      "detail": "Logical CPUs: 3",
+      "name": "runtime_cpu",
+      "status": "pass"
+    },
+    {
+      "detail": "At least 1 GiB available RAM",
+      "name": "runtime_ram",
+      "status": "pass"
+    },
+    {
+      "detail": "At least 1 GiB free disk",
+      "name": "runtime_disk",
+      "status": "pass"
+    },
+    {
+      "detail": "Missing: genesis_model/experiment_runner.py, genesis_model/controlled_experiment.py, genesis_model/replicated_comparison.py, genesis_model/evaluation_dashboard.py",
+      "name": "neural_core_inventory",
+      "status": "blocked"
+    },
+    {
+      "detail": "ValueError: Configuration file not found: /mnt/data/genesis_ai_work/GENESIS_AI_RECOVERED_BUNDLE/experiment_config.template.json",
+      "name": "v1_v2_training_config",
+      "status": "blocked"
+    },
+    {
+      "detail": "FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/genesis_ai_work/GENESIS_AI_RECOVERED_BUNDLE/data/benchmark/independent_v1.jsonl'",
+      "name": "independent_benchmark",
+      "status": "blocked"
+    },
+    {
+      "detail": "Manifest not found: /mnt/data/genesis_ai_work/GENESIS_AI_RECOVERED_BUNDLE/data/manifest.json",
+      "name": "dataset_manifest",
+      "status": "blocked"
+    },
+    {
+      "detail": "Manual source terms and permission review must be completed and explicitly confirmed",
+      "name": "manual_rights_review",
+      "status": "blocked"
+    }
+  ],
+  "configuration": {
+    "path": "/mnt/data/genesis_ai_work/GENESIS_AI_RECOVERED_BUNDLE/experiment_config.template.json",
+    "source": "file",
+    "values": null
+  },
+  "corpus_audit": null,
+  "created_utc": "2026-12-29T14:02:46.639319+00:00",
+  "dataset": null,
+  "dataset_intake_receipt": null,
+  "dataset_integrity": null,
+  "dataset_quality": null,
+  "hardware": {
+    "cpu_logical_count": 3,
+    "cuda_available": false,
+    "cuda_device_count": 0,
+    "cuda_devices": [],
+    "disk_free_bytes": 32027492352,
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "processor": null,
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "ram_available_bytes": 4861562880,
+    "ram_total_bytes": 6237163520,
+    "timestamp_utc": "2026-12-29T14:02:46.627140+00:00",
+    "torch_version": "2.10.0+cpu"
+  },
+  "limitations": [
+    "Metadata and receipt checks do not independently prove license legality or source authenticity.",
+    "Near-duplicate and quality checks are deterministic heuristics and require human interpretation.",
+    "Passing this gate authorizes consideration of a short baseline only; it does not authorize an 11-hour run.",
+    "GPU support is reported but not required; target-machine throughput and memory must be measured separately."
+  ],
+  "manual_attestations": {
+    "quality_review_confirmed": false,
+    "rights_review_confirmed": false,
+    "tool_legal_verification": false
+  },
+  "project": "GENESIS AI",
+  "project_root": "/mnt/data/genesis_ai_work/GENESIS_AI_RECOVERED_BUNDLE",
+  "review_checks": 0,
+  "schema_version": 1,
+  "stage": "M5.0 Dataset Review & Baseline Readiness",
+  "status": "blocked",
+  "training_authorized": false,
+  "training_started": false
+}

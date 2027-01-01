@@ -1,0 +1,25 @@
+{
+  "checked_date": "2026-12-29",
+  "projects": [
+    {
+      "name": "PyTorch TorchTitan",
+      "version": "0.5.0",
+      "license": "BSD-3-Clause",
+      "release_date": "2026-12-22",
+      "source": "https://pypi.org/project/torchtitan/0.5.0/",
+      "decision": "research_only",
+      "reason": "high-scale distributed pretraining/SFT/RL stack; current GENESIS runtime is CPU-only torch 2.10.0; latest upstream features request recent PyTorch nightly"
+    },
+    {
+      "name": "EleutherAI lm-evaluation-harness",
+      "version": "0.4.14.dev0",
+      "license": "MIT",
+      "commit": "9da15d3c8b63e9558c30623c84eded26d27d6fb2",
+      "source": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "decision": "pinned_optional_dependency_runtime_blocked",
+      "reason": "plugin entry-point API available on current main; external install blocked by DNS"
+    }
+  ],
+  "no_external_source_code_copied": true,
+  "no_weights_downloaded": true
+}

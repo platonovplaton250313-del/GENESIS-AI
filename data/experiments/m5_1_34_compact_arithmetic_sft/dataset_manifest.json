@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "datasets": [
+    {
+      "path": "pretraining_train.txt",
+      "source": "GENESIS M5.1.32 authored arithmetic corpus",
+      "license": "CC0-1.0",
+      "language": "ru",
+      "split": "train",
+      "collected_on": "2026-12-29",
+      "preprocessing": "genesis_preprocess_text_v1"
+    },
+    {
+      "path": "pretraining_validation.txt",
+      "source": "GENESIS M5.1.32 authored arithmetic corpus",
+      "license": "CC0-1.0",
+      "language": "ru",
+      "split": "validation",
+      "collected_on": "2026-12-29",
+      "preprocessing": "genesis_preprocess_text_v1"
+    },
+    {
+      "path": "pretraining_test.txt",
+      "source": "GENESIS M5.1.32 authored arithmetic corpus",
+      "license": "CC0-1.0",
+      "language": "ru",
+      "split": "test",
+      "collected_on": "2026-12-29",
+      "preprocessing": "genesis_preprocess_text_v1"
+    },
+    {
+      "path": "train.jsonl",
+      "source": "GENESIS deterministic operand-stratified arithmetic SFT generator v1",
+      "license": "CC0-1.0",
+      "language": "ru",
+      "split": "train",
+      "collected_on": "2026-12-29",
+      "preprocessing": "genesis_preprocess_text_v1"
+    },
+    {
+      "path": "validation.jsonl",
+      "source": "GENESIS deterministic operand-stratified arithmetic SFT generator v1",
+      "license": "CC0-1.0",
+      "language": "ru",
+      "split": "validation",
+      "collected_on": "2026-12-29",
+      "preprocessing": "genesis_preprocess_text_v1"
+    },
+    {
+      "path": "test.jsonl",
+      "source": "GENESIS deterministic operand-stratified arithmetic SFT generator v1",
+      "license": "CC0-1.0",
+      "language": "ru",
+      "split": "test",
+      "collected_on": "2026-12-29",
+      "preprocessing": "genesis_preprocess_text_v1"
+    }
+  ]
+}

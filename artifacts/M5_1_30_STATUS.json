@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "milestone": "M5.1.30",
+  "status": "local_work_complete_external_evaluator_blocked",
+  "package": {
+    "name": "genesis-ai-research",
+    "version": "0.1.4",
+    "wheel": "artifacts/wheelhouse/genesis_ai_research-0.1.4-py3-none-any.whl",
+    "size_bytes": 131005,
+    "sha256": "762f90bdbd8c453b07f8f759aa329bc8597c03e65f3626a83538a0e0f468bb1e",
+    "installed_in_disposable_target": true,
+    "benchmark_version": "1.2.0"
+  },
+  "verification": {
+    "tests_total": 110,
+    "tests_passed": 110,
+    "tests_failed": 0,
+    "resource_warnings_as_errors": true,
+    "compileall": "passed",
+    "wheel_install_and_entrypoint_metadata": "passed"
+  },
+  "benchmark_changes": [
+    "Wilson score interval on overall/category pass rates",
+    "strict per-case outcome and aggregate validation",
+    "paired exact two-sided McNemar comparison"
+  ],
+  "external_lm_eval": {
+    "status": "blocked",
+    "reason": "lm-eval is not installed; external runtime discovery cannot be tested",
+    "actual_runtime_discovery": {
+      "attempted": false,
+      "passed": false
+    }
+  },
+  "environment": {
+    "python": "3.13.5",
+    "pytorch": {
+      "installed": true,
+      "version": "2.10.0+cpu",
+      "cuda_available": false,
+      "cuda_devices": 0
+    },
+    "lm_eval_installed": false,
+    "transformers_installed": false,
+    "trl_installed": false,
+    "peft_installed": false,
+    "faiss_installed": false,
+    "openai_api_key_present": false,
+    "anthropic_api_key_present": false
+  },
+  "retained_checkpoints": [],
+  "dataset_files": [
+    {
+      "path": "data/benchmark/heldout_lm_v1.txt",
+      "size_bytes": 390,
+      "sha256": "01fe0dd658e0040edd057dcbed44a3eeab2304986bc7a81aee43d65df0144c33"
+    },
+    {
+      "path": "data/benchmark/independent_v1.jsonl",
+      "size_bytes": 2222,
+      "sha256": "3855eea9748efe0e1d68b6e3c2facb37cdc5ad531601cfcaa4fec7045752864b"
+    }
+  ],
+  "training": {
+    "runs_this_cycle": 0,
+    "optimizer_steps_this_cycle": 0,
+    "new_checkpoints": 0,
+    "weights_changed": false,
+    "capability_gain_measured": false
+  },
+  "limitations": [
+    "Fixed small benchmark suite is not a representative sample of all tasks.",
+    "Exact-document split guard does not identify semantic/paraphrase overlap.",
+    "No approved production training dataset or retained checkpoint is present.",
+    "External lm-evaluation-harness is not installed; no external tasks were run."
+  ]
+}

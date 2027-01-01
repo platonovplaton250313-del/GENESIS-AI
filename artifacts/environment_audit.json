@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-29",
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "torch": {
+    "installed": true,
+    "version": "2.10.0+cpu",
+    "cuda_available": false,
+    "cuda_devices": 0
+  },
+  "optional_packages": {
+    "safetensors": true,
+    "faiss": false,
+    "lm_eval": false,
+    "transformers": false,
+    "trl": false,
+    "peft": false,
+    "haystack": false,
+    "datasets": false,
+    "tokenizers": false
+  },
+  "api_credentials": {
+    "openai_present": false,
+    "anthropic_present": false
+  },
+  "network": {
+    "pypi_dns_resolution": "failed for faiss-cpu package-index probe"
+  },
+  "project_scope": "selected reconstructed bundle; not canonical full application"
+}

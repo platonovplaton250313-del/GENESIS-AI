@@ -1,0 +1,23 @@
+{
+  "milestone": "M5.1.29",
+  "status": "completed_local_adapter_hardening",
+  "completed_utc": "2026-12-29T17:52:03.512028+00:00",
+  "changes": [
+    "Per-target maximal-context causal likelihood scoring",
+    "Batched log-probability and greedy-token calculations",
+    "V1 and V2 scalar-reference parity tests"
+  ],
+  "verification": {
+    "unit_tests": 104,
+    "failures": 0,
+    "compileall": "passed",
+    "external_lm_eval_runtime": "blocked_not_installed"
+  },
+  "training": {
+    "runs": 0,
+    "optimizer_steps": 0,
+    "weight_updates": 0,
+    "retained_checkpoints": 0
+  },
+  "next": "M5.1.28-B \u2014 install pinned external lm-evaluation-harness in disposable environment and verify actual genesis-native registry discovery"
+}

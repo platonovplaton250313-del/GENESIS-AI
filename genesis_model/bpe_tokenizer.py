@@ -1,0 +1,147 @@
+"""Deterministic UTF-8 byte-level BPE tokenizer for GENESIS research models.
+
+The base vocabulary contains all 256 byte values, so encoding never fails for
+unseen Unicode characters. Merge rules are learned only from the supplied
+training text and are applied in their learned order.
+"""
+from __future__ import annotations
+
+import base64
+import json
+from collections import Counter
+from pathlib import Path
+from typing import Iterable
+
+
+class ByteBPETokenizer:
+    FORMAT_VERSION = 1
+    BASE_VOCAB_SIZE = 256
+
+    def __init__(self, merges: list[tuple[int, int]] | None = None):
+        self.merges = list(merges or [])
+        self._validate_merges()
+        self.vocab_size = self.BASE_VOCAB_SIZE + len(self.merges)
+        self._expanded: list[bytes] = [bytes([value]) for value in range(self.BASE_VOCAB_SIZE)]
+        for left, right in self.merges:
+            self._expanded.append(self._expanded[left] + self._expanded[right])
+
+    def _validate_merges(self) -> None:
+        for index, pair in enumerate(self.merges):
+            if (not isinstance(pair, (tuple, list)) or len(pair) != 2
+                    or any(type(token_id) is not int for token_id in pair)):
+                raise ValueError("Each BPE merge must contain two integer token ids")
+            new_id = self.BASE_VOCAB_SIZE + index
+            if any(token_id < 0 or token_id >= new_id for token_id in pair):
+                raise ValueError("BPE merge may only reference tokens created earlier")
+
+    @classmethod
+    def train(cls, texts: str | Iterable[str], vocab_size: int = 512,
+              min_frequency: int = 2) -> "ByteBPETokenizer":
+        if isinstance(texts, str):
+            text_items = [texts]
+        else:
+            text_items = list(texts)
+        if not text_items or not any(text_items):
+            raise ValueError("BPE training text is empty")
+        if type(vocab_size) is not int or not cls.BASE_VOCAB_SIZE <= vocab_size <= 65536:
+            raise ValueError("vocab_size must be between 256 and 65536")
+        if type(min_frequency) is not int or min_frequency < 2:
+            raise ValueError("min_frequency must be an integer of at least 2")
+
+        # Keep documents separate: a merge must never be learned across boundaries.
+        sequences = [list(item.encode("utf-8")) for item in text_items if item]
+        merges: list[tuple[int, int]] = []
+        next_id = cls.BASE_VOCAB_SIZE
+
+        while next_id < vocab_size:
+            pair_counts: Counter[tuple[int, int]] = Counter()
+            for sequence in sequences:
+                pair_counts.update(zip(sequence, sequence[1:]))
+            if not pair_counts:
+                break
+            # Stable tie-break makes tokenizer training reproducible.
+            pair, frequency = min(pair_counts.items(), key=lambda item: (-item[1], item[0]))
+            if frequency < min_frequency:
+                break
+
+            left, right = pair
+            merged_sequence_id = next_id
+            updated_sequences: list[list[int]] = []
+            for sequence in sequences:
+                updated: list[int] = []
+                index = 0
+                while index < len(sequence):
+                    if (index + 1 < len(sequence) and sequence[index] == left
+                            and sequence[index + 1] == right):
+                        updated.append(merged_sequence_id)
+                        index += 2
+                    else:
+                        updated.append(sequence[index])
+                        index += 1
+                updated_sequences.append(updated)
+            sequences = updated_sequences
+            merges.append((left, right))
+            next_id += 1
+
+        return cls(merges)
+
+    def encode(self, text: str) -> list[int]:
+        if not isinstance(text, str):
+            raise TypeError("text must be a string")
+        tokens = list(text.encode("utf-8"))
+        for merge_index, (left, right) in enumerate(self.merges):
+            merged_id = self.BASE_VOCAB_SIZE + merge_index
+            updated: list[int] = []
+            index = 0
+            while index < len(tokens):
+                if (index + 1 < len(tokens) and tokens[index] == left
+                        and tokens[index + 1] == right):
+                    updated.append(merged_id)
+                    index += 2
+                else:
+                    updated.append(tokens[index])
+                    index += 1
+            tokens = updated
+        return tokens
+
+    def decode(self, token_ids: list[int]) -> str:
+        chunks: list[bytes] = []
+        for token_id in token_ids:
+            if type(token_id) is not int or token_id < 0 or token_id >= self.vocab_size:
+                raise ValueError("Token id is outside the vocabulary")
+            chunks.append(self._expanded[token_id])
+        # Autoregressive sampling can emit a byte sequence that is not valid
+        # UTF-8. Preserve exact round-trips for valid data and replace malformed
+        # generated byte fragments instead of crashing inference.
+        return b"".join(chunks).decode("utf-8", errors="replace")
+
+    def save(self, path: str | Path) -> None:
+        payload = {
+            "type": "byte_bpe",
+            "format_version": self.FORMAT_VERSION,
+            "base_vocab_size": self.BASE_VOCAB_SIZE,
+            "merges": [list(pair) for pair in self.merges],
+            "vocab_size": self.vocab_size,
+            # Human-auditable checksum-friendly representation of learned tokens.
+            "merged_token_bytes_base64": [
+                base64.b64encode(value).decode("ascii") for value in self._expanded[256:]
+            ],
+        }
+        Path(path).write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    @classmethod
+    def load(cls, path: str | Path) -> "ByteBPETokenizer":
+        payload = json.loads(Path(path).read_text(encoding="utf-8"))
+        if (not isinstance(payload, dict) or payload.get("type") != "byte_bpe"
+                or payload.get("format_version") != cls.FORMAT_VERSION
+                or payload.get("base_vocab_size") != cls.BASE_VOCAB_SIZE
+                or not isinstance(payload.get("merges"), list)):
+            raise ValueError("Unsupported byte-BPE tokenizer format")
+        tokenizer = cls(payload["merges"])
+        if payload.get("vocab_size") != tokenizer.vocab_size:
+            raise ValueError("BPE vocabulary size does not match its merge rules")
+        expected_expansions = [base64.b64encode(value).decode("ascii")
+                               for value in tokenizer._expanded[256:]]
+        if payload.get("merged_token_bytes_base64") != expected_expansions:
+            raise ValueError("BPE expanded vocabulary failed integrity validation")
+        return tokenizer

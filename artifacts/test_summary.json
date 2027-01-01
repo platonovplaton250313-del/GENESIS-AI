@@ -1,0 +1,11 @@
+{
+  "suite": "selected reconstructed bundle",
+  "unit_tests_passed": 96,
+  "unit_tests_failed": 0,
+  "compileall": "passed",
+  "cli_benchmark_smoke": "passed_pipeline_smoke_only",
+  "production_training_runs": 0,
+  "optimizer_steps": 0,
+  "weights_changed": false,
+  "retained_production_checkpoints": 0
+}

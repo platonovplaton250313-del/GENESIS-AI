@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "stage": "M5.1.35",
+  "archive_name": "GENESIS_AI_M5_1_35_20261229.zip",
+  "initial_verified_archive_sha256": "ee7011c6a229782d8ae29c61a2be63e349822a29e7f45ca5bcc64662c79801de",
+  "initial_verified_archive_bytes": 5359734,
+  "project_files_manifest_verified": 311,
+  "manifest_file_count": 311,
+  "zip_crc": "passed",
+  "extracted_unit_tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "passed": 150,
+    "failed": 0,
+    "exit_code": 0
+  },
+  "extracted_compileall": {
+    "command": "python -m compileall -q genesis_model experiments tests",
+    "status": "passed",
+    "exit_code": 0
+  },
+  "wheel_present": "passed",
+  "note": "This report is included in the final archive. The final archive is rebuilt and CRC-checked after this report is added; final archive hash is provided in the external .sha256 sidecar."
+}

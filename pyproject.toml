@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genesis-ai-research"
+version = "0.1.12"
+description = "Native GENESIS research model and optional evaluation integrations"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "torch>=2.0",
+  "numpy>=1.24",
+  "safetensors>=0.4",
+]
+
+[project.optional-dependencies]
+evaluation = ["lm-eval @ git+https://github.com/EleutherAI/lm-evaluation-harness.git@9da15d3c8b63e9558c30623c84eded26d27d6fb2"]
+evaluation-lighteval = ["lighteval==0.13.0"]
+memory-faiss = ["faiss-cpu>=1.9"]
+
+[project.entry-points."lm_eval.models"]
+genesis-native = "genesis_model.lm_eval_adapter:GenesisLM"
+
+[tool.setuptools.packages.find]
+include = ["genesis_model*"]

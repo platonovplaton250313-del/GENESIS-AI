@@ -1,0 +1,2 @@
+A small language model predicts the next token from the tokens that came before it. A useful evaluation measures how well the model predicts text that was not used for training.
+A reproducible experiment records its model checkpoint, tokenizer, data fingerprint, configuration, software environment, and evaluation results. The same test data must remain separate from the training corpus.

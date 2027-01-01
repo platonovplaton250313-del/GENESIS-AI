@@ -1,0 +1,48 @@
+{
+  "suite_sha256": "50e7cb10e518e2964e4330e022eaf5452e490d813b8a8ef5e46b0255007cd4c6",
+  "tokenizer_sha256": "68b7a7d2e79babfd5e3f8e4554490f8d86fa1693fc73a1b4d292e495150b282d",
+  "ranking": [
+    {
+      "checkpoint_sha256": "ac96aee5b8bb82ab89240ea1d0a391dc6a1ecf8ef679c37f961ca61a055fe917",
+      "pass_rate": 0.0,
+      "passed_cases": 0,
+      "case_count": 120,
+      "confidence_interval_95": {
+        "lower": 0.0,
+        "upper": 0.031019166418703486,
+        "method": "wilson_score_95"
+      }
+    },
+    {
+      "checkpoint_sha256": "28d5683aec2daa9fa4f5c733ab3c981153737be107c13f1cd05082d95ee9f82d",
+      "pass_rate": 0.0,
+      "passed_cases": 0,
+      "case_count": 120,
+      "confidence_interval_95": {
+        "lower": 0.0,
+        "upper": 0.031019166418703486,
+        "method": "wilson_score_95"
+      }
+    }
+  ],
+  "paired_comparisons_vs_first_report": [
+    {
+      "baseline_checkpoint_sha256": "ac96aee5b8bb82ab89240ea1d0a391dc6a1ecf8ef679c37f961ca61a055fe917",
+      "candidate_checkpoint_sha256": "28d5683aec2daa9fa4f5c733ab3c981153737be107c13f1cd05082d95ee9f82d",
+      "paired_cases": 120,
+      "both_pass": 0,
+      "both_fail": 120,
+      "candidate_wins": 0,
+      "candidate_losses": 0,
+      "discordant_cases": 0,
+      "mcnemar_exact_two_sided_p": 1.0
+    }
+  ],
+  "statistical_notes": [
+    "Wilson score intervals summarize approximate binomial uncertainty for each fixed-suite pass rate.",
+    "Exact McNemar tests use paired per-case binary outcomes; small discordant counts have low power.",
+    "These fixed GENESIS-authored cases are not a random representative sample of all user tasks.",
+    "A statistically significant result on this suite does not establish general intelligence improvement."
+  ],
+  "warning": "Ranking applies only to this fixed synthetic suite; it is not a general intelligence score."
+}

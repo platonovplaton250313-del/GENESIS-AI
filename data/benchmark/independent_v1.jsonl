@@ -1,0 +1,12 @@
+{"case_id":"math-001","category":"math","prompt":"Return only the result: 2 + 3 = ","scorer":"exact","expected":"5","max_new_tokens":4}
+{"case_id":"math-002","category":"math","prompt":"Return only the result: 9 * 6 = ","scorer":"exact","expected":"54","max_new_tokens":5}
+{"case_id":"math-003","category":"math","prompt":"Return only the result: 100 - 37 = ","scorer":"exact","expected":"63","max_new_tokens":5}
+{"case_id":"logic-001","category":"logic","prompt":"Which number is odd: 12, 18, 21, 24? Return only the number. ","scorer":"exact","expected":"21","max_new_tokens":4}
+{"case_id":"logic-002","category":"logic","prompt":"All tulips are flowers. Some flowers are yellow. Does this prove some tulips are yellow? Answer yes or no only: ","scorer":"exact","expected":"no","max_new_tokens":4}
+{"case_id":"language-001","category":"language","prompt":"Give the plural of the English word child. Return one word only: ","scorer":"exact","expected":"children","max_new_tokens":12}
+{"case_id":"language-002","category":"language","prompt":"Translate to English in one word: кошка. Answer only with the word: ","scorer":"exact","expected":"cat","max_new_tokens":5}
+{"case_id":"programming-001","category":"programming","prompt":"Write a Python function named add that returns the sum of a and b. Output Python code only. ","scorer":"python_syntax","expected":"valid-python","max_new_tokens":48}
+{"case_id":"programming-002","category":"programming","prompt":"Write a Python function named is_even that returns True when n is even. Output Python code only. ","scorer":"python_syntax","expected":"valid-python","max_new_tokens":48}
+{"case_id":"instruction-001","category":"instruction","prompt":"Follow exactly: output the single uppercase word READY and nothing else. ","scorer":"exact","expected":"READY","max_new_tokens":8}
+{"case_id":"instruction-002","category":"instruction","prompt":"Output exactly three comma-separated letters in this order: A, B, C. No other text: ","scorer":"exact","expected":"A, B, C","max_new_tokens":12}
+{"case_id":"instruction-003","category":"instruction","prompt":"Reply with exactly one word: APPROVED. Do not explain. ","scorer":"exact","expected":"APPROVED","max_new_tokens":10}

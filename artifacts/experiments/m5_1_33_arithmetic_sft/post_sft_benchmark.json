@@ -1,0 +1,551 @@
+{
+  "benchmark_version": "1.2.0",
+  "suite_name": "sft_arithmetic_benchmark.jsonl",
+  "suite_sha256": "132577fd8962be27677d589a4f4348be8c9a84a82e557437a9876249f235d3e1",
+  "checkpoint_sha256": "5a615ad409e8524f795f3b3d72c8bc37b09d21ee1d13ee993b1babb44a56752d",
+  "tokenizer_sha256": "68b7a7d2e79babfd5e3f8e4554490f8d86fa1693fc73a1b4d292e495150b282d",
+  "device": "cpu",
+  "decoding": "greedy",
+  "case_count": 40,
+  "passed_cases": 1,
+  "pass_rate": 0.025,
+  "sample_size": 40,
+  "confidence_interval_95": {
+    "lower": 0.0044268315026814095,
+    "upper": 0.1288136896347409,
+    "method": "wilson_score_95"
+  },
+  "categories": {
+    "math": {
+      "passed": 1,
+      "total": 40,
+      "sample_size": 40,
+      "pass_rate": 0.025,
+      "confidence_interval_95": {
+        "lower": 0.0044268315026814095,
+        "upper": 0.1288136896347409,
+        "method": "wilson_score_95"
+      }
+    }
+  },
+  "generation_elapsed_seconds": 0.15441048699995008,
+  "elapsed_seconds": 0.22488226000041323,
+  "perplexity": {
+    "text_sha256": "25f0e2521cd625b34cea289f9a79ea218582c2c8933eb621cf32584b2d99c801",
+    "token_count": 2563,
+    "mean_negative_log_likelihood": 1.841622545716356,
+    "perplexity": 6.306762974999708,
+    "perplexity_overflow": false,
+    "context_window": 64,
+    "scoring": "causal next-token; every target token scored once"
+  },
+  "perplexity_input_sha256": "25f0e2521cd625b34cea289f9a79ea218582c2c8933eb621cf32584b2d99c801",
+  "training_separation": {
+    "status": "passed",
+    "training_manifest_sha256": "b4d79633dc7ea2590778aafbc4ef04278fe53304216fcd7d4bf5ef55c2c2ca1f",
+    "checked_files": [
+      {
+        "name": "sft_arithmetic_benchmark.jsonl",
+        "sha256": "132577fd8962be27677d589a4f4348be8c9a84a82e557437a9876249f235d3e1",
+        "normalized_sha256": "ef021f5feabcff461fb0a30e001b205b6d840e75e6a28ee78d9ea68aea5d3224"
+      },
+      {
+        "name": "independent_heldout.txt",
+        "sha256": "25f0e2521cd625b34cea289f9a79ea218582c2c8933eb621cf32584b2d99c801",
+        "normalized_sha256": "72c3c84d96cbda197b8295127269d99ee1208c3bace81ae5ef08db7ef716b55c"
+      }
+    ],
+    "scope": "exact path, byte hash and normalized-document hash; semantic overlap is not checked"
+  },
+  "training_manifest_sha256": "b4d79633dc7ea2590778aafbc4ef04278fe53304216fcd7d4bf5ef55c2c2ca1f",
+  "results": [
+    {
+      "case_id": "sft-heldout-001",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-10",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-002",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-003",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-004",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "1110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-005",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-10",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-006",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "1110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-007",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "1110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-008",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-009",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-010",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-011",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-012",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-10",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-013",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-014",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "1110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-015",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-016",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-017",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-018",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-019",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-10",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-020",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-021",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-022",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-023",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "1110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-024",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-025",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "1110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-026",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "1110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-027",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-028",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-029",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-030",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "1110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-031",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-032",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "1110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-033",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-034",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-035",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-10",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-036",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-037",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-038",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": true,
+      "output": "-11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-039",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "sft-heldout-040",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "1110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    }
+  ],
+  "limitations": [
+    "Small GENESIS-authored benchmark; not a broad capability evaluation or certification.",
+    "Exact-answer and contains checks do not assess explanation quality.",
+    "Python scoring checks syntax only; generated code is parsed and never executed.",
+    "Perplexity uses a separate held-out UTF-8 text file and the current tokenizer.",
+    "A benchmark comparison requires the same suite, tokenizer, runtime, training manifest and held-out text hashes.",
+    "Wilson intervals are approximate binomial uncertainty summaries; the fixed small suite is not a random sample of all tasks."
+  ]
+}

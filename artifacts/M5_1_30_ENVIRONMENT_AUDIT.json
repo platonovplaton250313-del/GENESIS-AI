@@ -1,0 +1,31 @@
+{
+  "python": "3.13.5",
+  "pytorch": {
+    "installed": true,
+    "version": "2.10.0+cpu",
+    "cuda_available": false,
+    "cuda_devices": 0
+  },
+  "lm_eval_installed": false,
+  "transformers_installed": false,
+  "trl_installed": false,
+  "peft_installed": false,
+  "faiss_installed": false,
+  "api_credentials_configured": {
+    "openai": false,
+    "anthropic": false
+  },
+  "retained_checkpoints": [],
+  "project_datasets": [
+    {
+      "path": "data/benchmark/heldout_lm_v1.txt",
+      "size_bytes": 390,
+      "sha256": "01fe0dd658e0040edd057dcbed44a3eeab2304986bc7a81aee43d65df0144c33"
+    },
+    {
+      "path": "data/benchmark/independent_v1.jsonl",
+      "size_bytes": 2222,
+      "sha256": "3855eea9748efe0e1d68b6e3c2facb37cdc5ad531601cfcaa4fec7045752864b"
+    }
+  ]
+}

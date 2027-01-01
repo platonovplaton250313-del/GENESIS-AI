@@ -1,0 +1,10 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/genesis_ai_current/GENESIS_AI
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: genesis-ai-research
+  Building wheel for genesis-ai-research (pyproject.toml): started
+  Building wheel for genesis-ai-research (pyproject.toml): finished with status 'done'
+  Created wheel for genesis-ai-research: filename=genesis_ai_research-0.1.4-py3-none-any.whl size=131005 sha256=762f90bdbd8c453b07f8f759aa329bc8597c03e65f3626a83538a0e0f468bb1e
+  Stored in directory: /tmp/pip-ephem-wheel-cache-lgjqft9k/wheels/8d/6a/d2/3cdb2efc58175861b5111039ad3cf7a6e1fd0d7b7d0aa31246
+Successfully built genesis-ai-research

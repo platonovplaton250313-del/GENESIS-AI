@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "metric": "validation_loss",
+  "direction": "minimize",
+  "step": 250,
+  "value": 1.812883264878217,
+  "validation_dataset_sha256": "adcdae72cbc7f2783752f4ec71b87f3b432bd68ec7b52aa06781b3ba481ad902",
+  "checkpoint_file": "genesis_sft_best_validation.pt",
+  "checkpoint_sha256": "9d71ccc393e015b0da41ba7bc259c421e5b12e6ea80c176ae9db91cd65dadb12",
+  "safetensors_file": "genesis_sft_best_validation.safetensors",
+  "safetensors_sha256": "2d7afbe200b0cc342071b4df9d61c448e1350e9c58cc624280182cda55f97e62"
+}

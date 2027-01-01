@@ -1,0 +1,6 @@
+{
+  "status": "blocked",
+  "report": "/mnt/data/genesis_ai_work/GENESIS_AI_RECOVERED_BUNDLE/artifacts/M5_1_23_READINESS_AUDIT.json",
+  "blocked_checks": 5,
+  "training_started": false
+}

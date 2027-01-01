@@ -1,0 +1,2 @@
+[lm_eval.models]
+genesis-native = genesis_model.lm_eval_adapter:GenesisLM

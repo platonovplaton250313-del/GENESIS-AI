@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "milestone": "M5.1.31-B",
+  "status": "local_adapter_hardened_external_runtime_blocked",
+  "package": {
+    "name": "genesis-ai-research",
+    "version": "0.1.7",
+    "wheel": "artifacts/wheelhouse/genesis_ai_research-0.1.7-py3-none-any.whl",
+    "size_bytes": 138358,
+    "sha256": "85878a8fd68775698c387a7e885c8e5683a3ca97f9f941f51ba7c6465a8655d5",
+    "installed_in_disposable_target": true
+  },
+  "verification": {
+    "tests_total": 126,
+    "tests_passed": 126,
+    "tests_failed": 0,
+    "resource_warnings_as_errors": true,
+    "compileall": "passed",
+    "targeted_lighteval_tests": 16,
+    "wheel_build": "passed",
+    "wheel_disposable_install_import": "passed",
+    "entry_point_metadata": "passed"
+  },
+  "adapter_contract": {
+    "unconditioned_pmi_logprobs": "implemented",
+    "full_vocabulary_logits": "explicitly_rejected",
+    "text_only": true,
+    "grammar_constraints": "rejected",
+    "multiple_samples": "rejected",
+    "stop_sequences": "implemented",
+    "dynamic_file_load_unit_test": "passed"
+  },
+  "external_lighteval": {
+    "expected_version": "0.13.0",
+    "status": "blocked",
+    "installed": false,
+    "cli_found": false,
+    "external_task_executed": false,
+    "reason": "LightEval package is absent and package-host DNS is unavailable"
+  },
+  "training": {
+    "runs_this_cycle": 0,
+    "optimizer_steps_this_cycle": 0,
+    "new_checkpoints": 0,
+    "weights_changed": false,
+    "capability_gain_measured": false
+  },
+  "environment_audit": "artifacts/M5_1_31_ENVIRONMENT_AUDIT.json",
+  "limitations": [
+    "LightEval external runtime was not installed or executed.",
+    "Native tokenizer has no BOS token; empty-context PMI excludes first token.",
+    "Full vocabulary logits, multimodal inputs, grammar decoding and multiple samples are unsupported.",
+    "No approved production training corpus or retained production checkpoint is present.",
+    "No model training or weight changes occurred."
+  ]
+}

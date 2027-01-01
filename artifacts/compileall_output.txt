@@ -1,0 +1,2 @@
+python -m compileall -q genesis_model tests
+exit_code=0

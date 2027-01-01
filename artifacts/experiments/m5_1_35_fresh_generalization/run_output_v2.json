@@ -1,0 +1,65 @@
+{
+  "stage": "M5.1.35",
+  "status": "completed_evaluation_only",
+  "suite_file": "data/experiments/m5_1_35_fresh_generalization/fresh_arithmetic_generalization_v2.jsonl",
+  "suite_sha256": "50e7cb10e518e2964e4330e022eaf5452e490d813b8a8ef5e46b0255007cd4c6",
+  "heldout_text_file": "data/experiments/m5_1_35_fresh_generalization/fresh_heldout_text_v2.txt",
+  "heldout_text_sha256": "470bf6ab6952d047a293d274a75a047e2129b4ac3f8963d53a364eae8369aebd",
+  "case_count": 120,
+  "operands": {
+    "minimum": 20,
+    "maximum": 99,
+    "overlaps_previous_range": false
+  },
+  "decontamination_report": "data/experiments/m5_1_35_fresh_generalization/decontamination_report_v2.json",
+  "decontamination": {
+    "status": "passed",
+    "previous_unique_expressions": 2129,
+    "new_suite_unique_expressions": 120,
+    "overlap_count": 0
+  },
+  "phrase_families": [
+    "addition_sum",
+    "subtraction_difference",
+    "multiplication_product"
+  ],
+  "evaluation_manifest_sha256": "e8960b14cff6dd081f7b67f8ca8e4d99d2aa91a39ac2cda603e94dc1db827b74",
+  "reports": {
+    "baseline": {
+      "checkpoint_sha256": "ac96aee5b8bb82ab89240ea1d0a391dc6a1ecf8ef679c37f961ca61a055fe917",
+      "passed_cases": 0,
+      "case_count": 120,
+      "pass_rate": 0.0,
+      "perplexity": 284.2254204657555,
+      "training_separation": "passed"
+    },
+    "candidate_sft_final": {
+      "checkpoint_sha256": "28d5683aec2daa9fa4f5c733ab3c981153737be107c13f1cd05082d95ee9f82d",
+      "passed_cases": 0,
+      "case_count": 120,
+      "pass_rate": 0.0,
+      "perplexity": 482.3994714479343,
+      "training_separation": "passed"
+    }
+  },
+  "paired_comparison": {
+    "baseline_checkpoint_sha256": "ac96aee5b8bb82ab89240ea1d0a391dc6a1ecf8ef679c37f961ca61a055fe917",
+    "candidate_checkpoint_sha256": "28d5683aec2daa9fa4f5c733ab3c981153737be107c13f1cd05082d95ee9f82d",
+    "paired_cases": 120,
+    "both_pass": 0,
+    "both_fail": 120,
+    "candidate_wins": 0,
+    "candidate_losses": 0,
+    "discordant_cases": 0,
+    "mcnemar_exact_two_sided_p": 1.0
+  },
+  "training_performed": false,
+  "weights_changed": false,
+  "limitations": [
+    "Synthetic GENESIS-authored exact-answer arithmetic cases only.",
+    "Exact expression triples were removed against all earlier TXT/JSONL experiment corpora; semantic or paraphrase overlap is not detected.",
+    "Alternate Russian prompt phrasing is used; only exact arithmetic expression decontamination is claimed.",
+    "The candidate is the final M5.1.34 SFT checkpoint, not a validation-selected best checkpoint.",
+    "No general reasoning or intelligence claim follows from this fixed suite."
+  ]
+}

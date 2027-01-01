@@ -1,0 +1,12 @@
+torch>=2.0
+numpy>=1.24
+safetensors>=0.4
+
+[evaluation]
+lm-eval@ git+https://github.com/EleutherAI/lm-evaluation-harness.git@9da15d3c8b63e9558c30623c84eded26d27d6fb2
+
+[evaluation-lighteval]
+lighteval==0.13.0
+
+[memory-faiss]
+faiss-cpu>=1.9

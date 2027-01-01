@@ -1,0 +1,33 @@
+{
+  "bundle_kind": "selected_library_recovery_with_engineering_updates",
+  "canonical_checkout_verified": false,
+  "package_layout_reconstructed": true,
+  "model_weights_included": false,
+  "production_dataset_included": false,
+  "live_api_calls_made": false,
+  "training_executed_during_assembly": false,
+  "omitted_incomplete_dependencies": [
+    "dual_teacher.data_deduplicator",
+    "dual_teacher.training_dataset_manager",
+    "dual_teacher.training_pipeline",
+    "dual_teacher.approval_chain"
+  ],
+  "notes": "Selected source files recovered from saved Library artifacts and extended with tested local engineering changes; not a complete canonical checkout. Optional external packages may be unverified.",
+  "recovery_date": "2026-12-29",
+  "milestones_added": [
+    "M5.1.23 reproducibility drift audit",
+    "M5.1.24 seed control",
+    "M5.1.25 safetensors checkpoints",
+    "M5.1.26 lm-eval adapter",
+    "M5.1.27 semantic vector memory",
+    "M5.1.28-C evaluation/training separation guard",
+    "M5.1.31 LightEval v0.13.0 custom-model adapter and PMI support"
+  ],
+  "external_source_code_copied": false,
+  "external_model_weights_downloaded": false,
+  "faiss_runtime_verified": false,
+  "lm_eval_runtime_verified": false,
+  "selected_test_count": 126,
+  "latest_package_version": "0.1.7",
+  "lighteval_runtime_verified": false
+}

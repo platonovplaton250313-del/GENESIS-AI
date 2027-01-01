@@ -1,0 +1,15 @@
+{
+  "python": "3.13.5",
+  "platform": "linux",
+  "torch": "2.10.0+cpu",
+  "cuda_available": false,
+  "cuda_devices": 0,
+  "lighteval_installed": false,
+  "lm_eval_installed": false,
+  "transformers_installed": false,
+  "trl_installed": false,
+  "faiss_installed": false,
+  "openai_api_key_present": false,
+  "anthropic_api_key_present": false,
+  "git_available": true
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "datasets": [
+    {
+      "path": "train.jsonl",
+      "source": "GENESIS deterministic arithmetic instruction generator M5.1.35",
+      "license": "CC0-1.0",
+      "language": "ru",
+      "split": "train",
+      "collected_on": "2026-12-29",
+      "preprocessing": "genesis_preprocess_text_v1"
+    },
+    {
+      "path": "validation.jsonl",
+      "source": "GENESIS deterministic arithmetic instruction generator M5.1.35",
+      "license": "CC0-1.0",
+      "language": "ru",
+      "split": "validation",
+      "collected_on": "2026-12-29",
+      "preprocessing": "genesis_preprocess_text_v1"
+    },
+    {
+      "path": "test.jsonl",
+      "source": "GENESIS deterministic arithmetic instruction generator M5.1.35",
+      "license": "CC0-1.0",
+      "language": "ru",
+      "split": "test",
+      "collected_on": "2026-12-29",
+      "preprocessing": "genesis_preprocess_text_v1"
+    }
+  ]
+}

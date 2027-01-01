@@ -1,0 +1,13 @@
+{
+  "command": "python -m pip wheel --no-deps --no-build-isolation . -w artifacts/wheelhouse",
+  "status": "passed",
+  "filename": "genesis_ai_research-0.1.2-py3-none-any.whl",
+  "size_bytes": 128641,
+  "sha256": "a3a694ad12dbe7e3d68e43dff9d40b7c68cef0faf99535e8ed23d297b9d8a6ff",
+  "wheel_crc": "passed",
+  "package_install_target_check": "passed",
+  "package_import_version": "0.1.2",
+  "lm_eval_models_entry_point": "present",
+  "preflight_module": "present",
+  "external_lm_eval_runtime": "blocked_not_installed"
+}

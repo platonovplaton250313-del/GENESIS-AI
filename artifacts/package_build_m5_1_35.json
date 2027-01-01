@@ -1,0 +1,9 @@
+{
+  "package": "genesis-ai-research",
+  "version": "0.1.10",
+  "wheel": "artifacts/wheelhouse/genesis_ai_research-0.1.10-py3-none-any.whl",
+  "bytes": 141609,
+  "sha256": "c8417182b2370586bbc43332935ef82b4782e624c9d61580a2480cb414d5302f",
+  "build_command": "python -m pip wheel --no-deps --no-build-isolation . --wheel-dir artifacts/wheelhouse",
+  "build_exit_code": 0
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "milestone": "M5.1.37-A",
+  "review_date": "2026-12-29",
+  "purpose": "Candidate registry for a broader Russian-English GENESIS research corpus. No data has been downloaded or approved for training.",
+  "candidates": [
+    {
+      "id": "OpenAssistant/oasst1",
+      "url": "https://huggingface.co/datasets/OpenAssistant/oasst1",
+      "declared_license": "Apache-2.0",
+      "languages": ["English", "Russian", "33 other languages"],
+      "declared_scale": "161443 human-generated messages; current dataset viewer reports about 84.4k train rows",
+      "provenance": "Human-generated and human-annotated crowdsourced conversations; 13500+ contributors per dataset card",
+      "use_case": "Primary candidate for multilingual assistant-style conversation, after filtering",
+      "risk_controls": ["Use only approved/non-deleted records", "Inspect review_result and detoxify metadata", "Exclude spam split", "Run content safety and PII filters", "Deduplicate conversation trees", "Preserve attribution and source IDs"],
+      "status": "candidate_pending_sample_audit",
+      "reason": "Best visible multilingual human-conversation provenance among reviewed candidates; raw data must not be ingested unfiltered"
+    },
+    {
+      "id": "SonexaAI/ru_eng-dataset",
+      "url": "https://huggingface.co/datasets/SonexaAI/ru_eng-dataset",
+      "declared_license": "CC-BY-4.0",
+      "languages": ["English", "Russian"],
+      "declared_scale": "60000 synthetic prompt-response rows; 59000 train and 1000 validation per card",
+      "provenance": "Dataset card says synthetic; repository currently shows one contributor and two commits",
+      "use_case": "Small bilingual format/tokenizer baseline, not advanced reasoning training",
+      "risk_controls": ["Verify attribution requirements", "Audit examples and template duplication", "Check language balance", "Check train/validation contamination", "Safety and PII screening"],
+      "status": "candidate_pending_sample_audit",
+      "reason": "Useful declared bilingual coverage and explicit license, but low complexity and limited public provenance history"
+    },
+    {
+      "id": "IlyaGusev/ru_turbo_alpaca",
+      "url": "https://huggingface.co/datasets/IlyaGusev/ru_turbo_alpaca",
+      "declared_license": "CC-BY-4.0",
+      "languages": ["Russian"],
+      "declared_scale": "18374 examples per dataset metadata",
+      "provenance": "Dataset card describes ChatGPT-generated Russian instructions and links self-instruct code",
+      "use_case": "Supplementary Russian instruction-format candidate",
+      "risk_controls": ["Attribution", "Factuality sampling", "Template deduplication", "Safety and PII screening", "No use as ground-truth reasoning benchmark"],
+      "status": "deferred_supplement",
+      "reason": "Synthetic single-language instruction data; not sufficient as a general corpus"
+    },
+    {
+      "id": "HuggingFaceFW/fineweb-edu",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu",
+      "declared_license": "ODC-By-1.0",
+      "languages": ["Primarily English"],
+      "declared_scale": "Large Common Crawl-derived educational web corpus",
+      "provenance": "Web-crawled Common Crawl source; dataset card explicitly subjects use to Common Crawl Terms of Use",
+      "use_case": "Potential English pretraining text only after source-level legal and safety review",
+      "risk_controls": ["Review ODC-By obligations and Common Crawl Terms", "Source-level provenance sampling", "Copyright/privacy filtering", "PII and safety filtering", "Deduplicate before splitting"],
+      "status": "blocked_pending_legal_provenance_review",
+      "reason": "Dataset-level ODC-By declaration does not itself settle rights in every underlying web document"
+    },
+    {
+      "id": "HuggingFaceTB/smollm-corpus",
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/smollm-corpus",
+      "declared_license": "ODC-By",
+      "languages": ["English"],
+      "declared_scale": "About 673 GB in current Hub metadata",
+      "provenance": "Contains named subsets including Cosmopedia v2, FineWeb-Edu-Dedup and Python-Edu; component-level provenance must be reviewed",
+      "use_case": "Research reference for small-model corpus composition, not a practical download for current host",
+      "risk_controls": ["Audit each subset separately", "Verify underlying source terms", "Filter code/doc content", "Check size and compute budget"],
+      "status": "deferred_resource_and_provenance",
+      "reason": "Far beyond current CPU/RAM environment and composite licence/provenance needs separate review"
+    },
+    {
+      "id": "d0rj/ru-instruct",
+      "url": "https://huggingface.co/datasets/d0rj/ru-instruct",
+      "declared_license": "Apache-2.0",
+      "languages": ["Russian", "Code-tagged examples"],
+      "declared_scale": "About 754k rows; repository about 839 MB per Hub metadata",
+      "provenance": "Tagged synthetic; public page currently shows one contributor; full origin/recipe not yet audited",
+      "use_case": "Possible later Russian instruction/code supplement",
+      "risk_controls": ["Inspect full dataset card and sources", "Audit code licences", "Check safety and PII", "Deduplicate against other Russian instruction datasets", "Validate generated answers"],
+      "status": "deferred_pending_provenance_and_quality_audit",
+      "reason": "Declared Apache-2.0 is not enough to establish quality or source provenance"
+    },
+    {
+      "id": "pinzhenchen/alpaca-cleaned-ru",
+      "url": "https://huggingface.co/datasets/pinzhenchen/alpaca-cleaned-ru",
+      "declared_license": "CC-BY-NC-4.0",
+      "languages": ["Russian"],
+      "declared_scale": "About 51.8k rows per Hub metadata",
+      "provenance": "Russian Alpaca adaptation; non-commercial restriction declared",
+      "use_case": "Not selected for a generally reusable GENESIS corpus",
+      "risk_controls": ["Do not mix into any commercial/restricted deployment without separate rights review"],
+      "status": "excluded_noncommercial_license",
+      "reason": "Non-commercial licence restriction is incompatible with a broadly reusable platform objective"
+    }
+  ],
+  "ingestion_status": {
+    "datasets_downloaded": 0,
+    "rows_imported": 0,
+    "training_authorized": false,
+    "reason": "Metadata review only; sample-level safety, quality, provenance and licence checks remain incomplete"
+  }
+}

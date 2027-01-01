@@ -1,0 +1,142 @@
+{
+  "experiment": "M5.1.32 synthetic arithmetic language-model training",
+  "status": "completed",
+  "purpose": "Research-only training pipeline and narrow held-out arithmetic probe; not production model training.",
+  "environment": {
+    "device": "cpu",
+    "cuda_available": false,
+    "seed": 20261229,
+    "deterministic_algorithms_requested": true,
+    "seed_application": {
+      "seed_config": {
+        "python": 20261229,
+        "numpy": 20261229,
+        "torch": 20261229,
+        "cuda": 20261229
+      },
+      "applied": {
+        "python": true,
+        "numpy": true,
+        "torch": true,
+        "cuda": false
+      },
+      "deterministic_algorithms_requested": true
+    }
+  },
+  "dataset": {
+    "manifest": "/mnt/data/genesis_ai_current/GENESIS_AI/data/experiments/m5_1_32_arithmetic/dataset_manifest.json",
+    "suite": "/mnt/data/genesis_ai_current/GENESIS_AI/data/experiments/m5_1_32_arithmetic/independent_arithmetic_benchmark.jsonl",
+    "heldout_text": "/mnt/data/genesis_ai_current/GENESIS_AI/data/experiments/m5_1_32_arithmetic/independent_heldout.txt",
+    "counts": {
+      "train": 900,
+      "validation": 150,
+      "test": 150,
+      "independent_heldout": 90,
+      "benchmark_cases": 40
+    },
+    "documents": 3,
+    "unique_arithmetic_expressions": 1290,
+    "provenance": "All examples are generated from integer addition, subtraction and multiplication by this source script. No external text or benchmark answer set is used."
+  },
+  "training_config": {
+    "block_size": 64,
+    "d_model": 32,
+    "n_heads": 4,
+    "n_layers": 1,
+    "dropout": 0.0,
+    "batch_size": 8,
+    "steps": 600,
+    "learning_rate": 0.001,
+    "eval_interval": 30,
+    "seed": 20261229,
+    "tokenizer_type": "byte_bpe",
+    "bpe_vocab_size": 280,
+    "bpe_min_frequency": 2,
+    "gradient_accumulation_steps": 1,
+    "lr_scheduler": "cosine",
+    "warmup_steps": 5,
+    "checkpoint_interval": 50,
+    "mixed_precision": "none",
+    "architecture": "v1",
+    "n_kv_heads": 2,
+    "mlp_multiplier": 2.6666666666666665,
+    "deterministic_algorithms": true
+  },
+  "baseline": {
+    "checkpoint": "/mnt/data/genesis_ai_current/GENESIS_AI/artifacts/experiments/m5_1_32_arithmetic/baseline/genesis_initial.safetensors",
+    "sha256": "ac96aee5b8bb82ab89240ea1d0a391dc6a1ecf8ef679c37f961ca61a055fe917",
+    "math_accuracy": 0.0,
+    "perplexity": 283.14531981507986
+  },
+  "trained": {
+    "checkpoint": "/mnt/data/genesis_ai_current/GENESIS_AI/artifacts/experiments/m5_1_32_arithmetic/trained/genesis_transformer.safetensors",
+    "checkpoint_sha256": "fd316798edf3115af33aac132fdaf2902d2c35f6d91d8c20f42dfea65b4ccc7d",
+    "resume_state": "/mnt/data/genesis_ai_current/GENESIS_AI/artifacts/experiments/m5_1_32_arithmetic/trained/training_state.pt",
+    "steps": 600,
+    "optimizer_steps_applied_total": 600,
+    "optimizer_steps_applied_last_session": 450,
+    "parameters": 23840,
+    "initial_validation_loss": 5.648234128952026,
+    "best_validation_loss": 0.87271299213171,
+    "held_out_test_loss": 0.8817354962229729,
+    "held_out_test_perplexity": 2.415087446604198,
+    "math_accuracy": 0.0,
+    "perplexity": 2.399841794308164
+  },
+  "comparison": {
+    "suite_sha256": "b824bbdf8d88ca14f1963a0d50424193e15ff089108a4288b126e73ceeb147fd",
+    "tokenizer_sha256": "68b7a7d2e79babfd5e3f8e4554490f8d86fa1693fc73a1b4d292e495150b282d",
+    "ranking": [
+      {
+        "checkpoint_sha256": "ac96aee5b8bb82ab89240ea1d0a391dc6a1ecf8ef679c37f961ca61a055fe917",
+        "pass_rate": 0.0,
+        "passed_cases": 0,
+        "case_count": 40,
+        "confidence_interval_95": {
+          "lower": 0.0,
+          "upper": 0.08762160119728664,
+          "method": "wilson_score_95"
+        }
+      },
+      {
+        "checkpoint_sha256": "fd316798edf3115af33aac132fdaf2902d2c35f6d91d8c20f42dfea65b4ccc7d",
+        "pass_rate": 0.0,
+        "passed_cases": 0,
+        "case_count": 40,
+        "confidence_interval_95": {
+          "lower": 0.0,
+          "upper": 0.08762160119728664,
+          "method": "wilson_score_95"
+        }
+      }
+    ],
+    "paired_comparisons_vs_first_report": [
+      {
+        "baseline_checkpoint_sha256": "ac96aee5b8bb82ab89240ea1d0a391dc6a1ecf8ef679c37f961ca61a055fe917",
+        "candidate_checkpoint_sha256": "fd316798edf3115af33aac132fdaf2902d2c35f6d91d8c20f42dfea65b4ccc7d",
+        "paired_cases": 40,
+        "both_pass": 0,
+        "both_fail": 40,
+        "candidate_wins": 0,
+        "candidate_losses": 0,
+        "discordant_cases": 0,
+        "mcnemar_exact_two_sided_p": 1.0
+      }
+    ],
+    "statistical_notes": [
+      "Wilson score intervals summarize approximate binomial uncertainty for each fixed-suite pass rate.",
+      "Exact McNemar tests use paired per-case binary outcomes; small discordant counts have low power.",
+      "These fixed GENESIS-authored cases are not a random representative sample of all user tasks.",
+      "A statistically significant result on this suite does not establish general intelligence improvement."
+    ],
+    "warning": "Ranking applies only to this fixed synthetic suite; it is not a general intelligence score."
+  },
+  "perplexity_reduction_factor": 117.98499404695389,
+  "interpretation": [
+    "All training examples are original programmatically generated integer arithmetic examples.",
+    "Validation/test splits are separately generated with disjoint operand-operation tuples.",
+    "The independent benchmark contains 40 held-out arithmetic prompts not present in the training split.",
+    "Any loss decrease or exact-match score applies only to this synthetic task distribution; it does not demonstrate general reasoning, math, coding or broad intelligence improvement.",
+    "This run does not replace a reviewed real-world corpus, a production training gate or a production checkpoint."
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "model": "GENESIS native Transformer supervised fine-tuning",
+  "sft_version": "0.1.0",
+  "base_checkpoint_sha256": "28d5683aec2daa9fa4f5c733ab3c981153737be107c13f1cd05082d95ee9f82d",
+  "tokenizer_sha256": "68b7a7d2e79babfd5e3f8e4554490f8d86fa1693fc73a1b4d292e495150b282d",
+  "device": "cpu",
+  "training_config": {
+    "steps": 600,
+    "batch_size": 8,
+    "learning_rate": 0.0001,
+    "gradient_accumulation_steps": 1,
+    "eval_interval": 50,
+    "checkpoint_interval": 100,
+    "lr_scheduler": "cosine",
+    "warmup_steps": 20,
+    "seed": 351354,
+    "mixed_precision": "none",
+    "weight_decay": 0.01,
+    "deterministic_algorithms": true
+  },
+  "reproducibility_record": {
+    "schema_version": 1,
+    "contract": "genesis.training_reproducibility_record.v1",
+    "seed_application": {
+      "seed_config": {
+        "python": 351354,
+        "numpy": 351354,
+        "torch": 351354,
+        "cuda": 351354
+      },
+      "applied": {
+        "python": true,
+        "numpy": true,
+        "torch": true,
+        "cuda": false
+      },
+      "deterministic_algorithms_requested": true
+    },
+    "source_revision": "sha256:03986648ae0d7ce3c252397324791e38e39e29e8621854fc890e262bd5e2de79",
+    "reproducibility_evidence": {
+      "schema_version": 1,
+      "contract": "genesis.reproducibility_evidence.v1",
+      "seed_config": {
+        "python": 351354,
+        "numpy": 351354,
+        "torch": 351354,
+        "cuda": 351354
+      },
+      "training_config_sha256": "a3fcb005cc50921bfbf760e4e607ec41f7b86fff04ee7253bff79ec9f070e522",
+      "source_revision": "sha256:03986648ae0d7ce3c252397324791e38e39e29e8621854fc890e262bd5e2de79",
+      "determinism": {
+        "torch_available": true,
+        "torch_deterministic_algorithms": true,
+        "cudnn_available": false,
+        "cudnn_deterministic": true,
+        "cudnn_benchmark": false,
+        "cudnn_allow_tf32": false,
+        "cuda_matmul_allow_tf32": false,
+        "python_hash_seed": null,
+        "cublas_workspace_config": null
+      },
+      "evidence_sha256": "2789aeabc8569dc95efad7ed618b63525e346271962d9e6e145661ef09ae797b"
+    },
+    "resume_policy": "total_steps_may_extend_only",
+    "record_sha256": "883d50c18d2ee1d0e9b065a5ff37178acd6381359d63e0947367889be48489b6"
+  },
+  "resume_reproducibility_status": "new_run",
+  "seed_application": {
+    "seed_config": {
+      "python": 351354,
+      "numpy": 351354,
+      "torch": 351354,
+      "cuda": 351354
+    },
+    "applied": {
+      "python": true,
+      "numpy": true,
+      "torch": true,
+      "cuda": false
+    },
+    "deterministic_algorithms_requested": true
+  },
+  "safe_checkpoint": {
+    "path": "/mnt/data/genesis_ai_current/GENESIS_AI/artifacts/experiments/m5_1_35_balanced_arithmetic_sft/sft_run/genesis_sft.safetensors",
+    "sha256": "d40ef1a8097035ac438c5b5540f9dde21a2d386814fed2c76a943552a06687ea",
+    "size_bytes": 97208,
+    "format": "genesis.safetensors.v1",
+    "model_id": "genesis-native"
+  },
+  "resumed_from_step": 0,
+  "global_step": 600,
+  "train_examples": 450,
+  "validation_examples": 135,
+  "test_examples": 135,
+  "train_supervised_assistant_tokens": 1897,
+  "validation_supervised_assistant_tokens": 561,
+  "test_supervised_assistant_tokens": 558,
+  "train_dataset_sha256": "3d55420550b2129812edd2e7cec5979d042556ab668a28b9173dca4a111112f0",
+  "validation_dataset_sha256": "adcdae72cbc7f2783752f4ec71b87f3b432bd68ec7b52aa06781b3ba481ad902",
+  "test_dataset_sha256": "134e1f0a0644e2e3e4f238dcbe6a7e423cc67201ca4a4079302e504ae10b87ae",
+  "validation_metrics": [
+    {
+      "loss": 4.229734777766753,
+      "perplexity": 68.6990092527355,
+      "supervised_tokens": 561,
+      "windows": 135,
+      "step": 1,
+      "learning_rate": 5e-06,
+      "elapsed_seconds": 0.3474680449999141,
+      "approximate_input_tokens_per_second": 1473.5167949044826
+    },
+    {
+      "loss": 1.932386469713507,
+      "perplexity": 6.905971483428724,
+      "supervised_tokens": 561,
+      "windows": 135,
+      "step": 50,
+      "learning_rate": 9.938229322033448e-05,
+      "elapsed_seconds": 3.770038096999997,
+      "approximate_input_tokens_per_second": 6790.382309497394
+    },
+    {
+      "loss": 1.83907910379284,
+      "perplexity": 6.290742471893548,
+      "supervised_tokens": 561,
+      "windows": 135,
+      "step": 100,
+      "learning_rate": 9.547647566214241e-05,
+      "elapsed_seconds": 5.13993907799977,
+      "approximate_input_tokens_per_second": 9961.207559667168
+    },
+    {
+      "loss": 1.8250554538665609,
+      "perplexity": 6.20313899760954,
+      "supervised_tokens": 561,
+      "windows": 135,
+      "step": 150,
+      "learning_rate": 8.824403125046225e-05,
+      "elapsed_seconds": 6.1678720660002,
+      "approximate_input_tokens_per_second": 12451.620133846905
+    },
+    {
+      "loss": 1.821123588956401,
+      "perplexity": 6.178796979175792,
+      "supervised_tokens": 561,
+      "windows": 135,
+      "step": 200,
+      "learning_rate": 7.82140168975974e-05,
+      "elapsed_seconds": 7.422118935000071,
+      "approximate_input_tokens_per_second": 13796.59917831794
+    },
+    {
+      "loss": 1.812883264878217,
+      "perplexity": 6.128090893865958,
+      "supervised_tokens": 561,
+      "windows": 135,
+      "step": 250,
+      "learning_rate": 6.612013315094732e-05,
+      "elapsed_seconds": 9.768994021999788,
+      "approximate_input_tokens_per_second": 13102.6797346527
+    },
+    {
+      "loss": 1.8207153483508105,
+      "perplexity": 6.176275058165499,
+      "supervised_tokens": 561,
+      "windows": 135,
+      "step": 300,
+      "learning_rate": 5.28470536323965e-05,
+      "elapsed_seconds": 11.153160697999738,
+      "approximate_input_tokens_per_second": 13771.880829041347
+    },
+    {
+      "loss": 1.819453791926039,
+      "perplexity": 6.168488251465465,
+      "supervised_tokens": 561,
+      "windows": 135,
+      "step": 350,
+      "learning_rate": 3.936571072208211e-05,
+      "elapsed_seconds": 12.737167095000586,
+      "approximate_input_tokens_per_second": 14069.062505298927
+    },
+    {
+      "loss": 1.8278243936956886,
+      "perplexity": 6.220338918028635,
+      "supervised_tokens": 561,
+      "windows": 135,
+      "step": 400,
+      "learning_rate": 2.6662271371016746e-05,
+      "elapsed_seconds": 14.322658842000237,
+      "approximate_input_tokens_per_second": 14299.021030888323
+    },
+    {
+      "loss": 1.8382293442778834,
+      "perplexity": 6.285399124223709,
+      "supervised_tokens": 561,
+      "windows": 135,
+      "step": 450,
+      "learning_rate": 1.5665998497260958e-05,
+      "elapsed_seconds": 16.154590737000035,
+      "approximate_input_tokens_per_second": 14262.199751820273
+    },
+    {
+      "loss": 1.8292710547353708,
+      "perplexity": 6.229344152185136,
+      "supervised_tokens": 561,
+      "windows": 135,
+      "step": 500,
+      "learning_rate": 7.181274940458804e-06,
+      "elapsed_seconds": 17.24138828300056,
+      "approximate_input_tokens_per_second": 14847.992272896467
+    },
+    {
+      "loss": 1.82820912733435,
+      "perplexity": 6.222732552080519,
+      "supervised_tokens": 561,
+      "windows": 135,
+      "step": 550,
+      "learning_rate": 1.8287624563315841e-06,
+      "elapsed_seconds": 18.02270313400004,
+      "approximate_input_tokens_per_second": 15624.737194320109
+    },
+    {
+      "loss": 1.8296465338232684,
+      "perplexity": 6.2316835798211905,
+      "supervised_tokens": 561,
+      "windows": 135,
+      "step": 600,
+      "learning_rate": 0.0,
+      "elapsed_seconds": 19.358937879999758,
+      "approximate_input_tokens_per_second": 15868.639173504278
+    }
+  ],
+  "best_validation": {
+    "step": 250,
+    "loss": 1.812883264878217,
+    "validation_dataset_sha256": "adcdae72cbc7f2783752f4ec71b87f3b432bd68ec7b52aa06781b3ba481ad902",
+    "checkpoint_available": true
+  },
+  "best_validation_checkpoint": {
+    "schema_version": 1,
+    "metric": "validation_loss",
+    "direction": "minimize",
+    "step": 250,
+    "value": 1.812883264878217,
+    "validation_dataset_sha256": "adcdae72cbc7f2783752f4ec71b87f3b432bd68ec7b52aa06781b3ba481ad902",
+    "checkpoint_file": "genesis_sft_best_validation.pt",
+    "checkpoint_sha256": "9d71ccc393e015b0da41ba7bc259c421e5b12e6ea80c176ae9db91cd65dadb12",
+    "safetensors_file": "genesis_sft_best_validation.safetensors",
+    "safetensors_sha256": "2d7afbe200b0cc342071b4df9d61c448e1350e9c58cc624280182cda55f97e62"
+  },
+  "checkpoint_selection": {
+    "metric": "validation_loss",
+    "direction": "minimize",
+    "test_split_used_for_selection": false,
+    "validation_dataset_sha256": "adcdae72cbc7f2783752f4ec71b87f3b432bd68ec7b52aa06781b3ba481ad902"
+  },
+  "test_metrics": {
+    "loss": 1.8740370418863057,
+    "perplexity": 6.514542867019774,
+    "supervised_tokens": 558,
+    "windows": 135
+  },
+  "performance": {
+    "wall_seconds_including_validation_and_checkpoint_io": 19.522749664000003,
+    "optimizer_step_attempts": 600,
+    "approximate_input_tokens_per_second": 15735.488355232948,
+    "peak_cuda_memory_bytes": null
+  },
+  "gradient_scaler_enabled": false,
+  "warning": "Experimental SFT run; instruction quality, safety and generalization are not production validated."
+}

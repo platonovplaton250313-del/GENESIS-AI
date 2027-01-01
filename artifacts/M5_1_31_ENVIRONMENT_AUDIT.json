@@ -1,0 +1,38 @@
+{
+  "checked_utc": "2026-12-29T18:35:00+00:00",
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "packages": {
+    "lighteval": false,
+    "lm_eval": false,
+    "transformers": false,
+    "trl": false,
+    "peft": false,
+    "faiss": false,
+    "safetensors": true,
+    "numpy": true,
+    "torch": true
+  },
+  "pytorch_version": "2.10.0+cpu",
+  "cuda_available": false,
+  "cuda_devices": 0,
+  "openai_api_key_present": false,
+  "anthropic_api_key_present": false,
+  "retained_checkpoint_files": [],
+  "data_files": [
+    {
+      "path": "data/benchmark/heldout_lm_v1.txt",
+      "size_bytes": 390,
+      "sha256": "01fe0dd658e0040edd057dcbed44a3eeab2304986bc7a81aee43d65df0144c33"
+    },
+    {
+      "path": "data/benchmark/independent_v1.jsonl",
+      "size_bytes": 2222,
+      "sha256": "3855eea9748efe0e1d68b6e3c2facb37cdc5ad531601cfcaa4fec7045752864b"
+    }
+  ],
+  "dns": {
+    "github.com": "unresolved in this environment",
+    "pypi.org": "unresolved in this environment"
+  }
+}

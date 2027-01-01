@@ -1,0 +1,31 @@
+{
+  "run_type": "synthetic_pipeline_smoke",
+  "date": "2026-12-29",
+  "source_text": "abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde abcde ",
+  "model": {
+    "architecture": "GENESIS V1",
+    "tokenizer": "character",
+    "vocab_size": 6,
+    "block_size": 16,
+    "d_model": 32,
+    "heads": 4,
+    "layers": 1,
+    "parameters": 13536
+  },
+  "device": "CPU",
+  "torch": "2.10.0+cpu",
+  "seed": 1729,
+  "deterministic_algorithms": true,
+  "batch_size": 4,
+  "optimizer_steps": 2,
+  "learning_rate": 0.001,
+  "initial_train_loss": 1.8226299,
+  "initial_validation_loss": 1.8240096,
+  "best_validation_loss": 1.709594,
+  "temporary_safetensors_bytes": 55992,
+  "safetensors_reload": "passed",
+  "heldout_test_metric": null,
+  "retained_checkpoint": false,
+  "weights_retained": false,
+  "interpretation": "Pipeline/export/load smoke test only; no capability improvement claim."
+}

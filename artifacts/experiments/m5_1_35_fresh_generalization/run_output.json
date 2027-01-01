@@ -1,0 +1,58 @@
+{
+  "stage": "M5.1.35",
+  "status": "completed_evaluation_only",
+  "suite_file": "data/experiments/m5_1_35_fresh_generalization/fresh_arithmetic_generalization.jsonl",
+  "suite_sha256": "0b8d848949e89fccfe4f27d53c4311cc5cfb990483aea2e6b8456535c7bc7768",
+  "heldout_text_file": "data/experiments/m5_1_35_fresh_generalization/fresh_heldout_text.txt",
+  "heldout_text_sha256": "470bf6ab6952d047a293d274a75a047e2129b4ac3f8963d53a364eae8369aebd",
+  "case_count": 120,
+  "operands": {
+    "minimum": 20,
+    "maximum": 99,
+    "overlaps_previous_0_19": false
+  },
+  "phrase_families": [
+    "addition_sum",
+    "subtraction_difference",
+    "multiplication_product"
+  ],
+  "evaluation_manifest_sha256": "e8960b14cff6dd081f7b67f8ca8e4d99d2aa91a39ac2cda603e94dc1db827b74",
+  "reports": {
+    "baseline": {
+      "checkpoint_sha256": "ac96aee5b8bb82ab89240ea1d0a391dc6a1ecf8ef679c37f961ca61a055fe917",
+      "passed_cases": 0,
+      "case_count": 120,
+      "pass_rate": 0.0,
+      "perplexity": 284.2254204657555,
+      "training_separation": "passed"
+    },
+    "candidate_sft_final": {
+      "checkpoint_sha256": "28d5683aec2daa9fa4f5c733ab3c981153737be107c13f1cd05082d95ee9f82d",
+      "passed_cases": 0,
+      "case_count": 120,
+      "pass_rate": 0.0,
+      "perplexity": 482.3994714479343,
+      "training_separation": "passed"
+    }
+  },
+  "paired_comparison": {
+    "baseline_checkpoint_sha256": "ac96aee5b8bb82ab89240ea1d0a391dc6a1ecf8ef679c37f961ca61a055fe917",
+    "candidate_checkpoint_sha256": "28d5683aec2daa9fa4f5c733ab3c981153737be107c13f1cd05082d95ee9f82d",
+    "paired_cases": 120,
+    "both_pass": 0,
+    "both_fail": 120,
+    "candidate_wins": 0,
+    "candidate_losses": 0,
+    "discordant_cases": 0,
+    "mcnemar_exact_two_sided_p": 1.0
+  },
+  "training_performed": false,
+  "weights_changed": false,
+  "limitations": [
+    "Synthetic GENESIS-authored exact-answer arithmetic cases only.",
+    "All operands are outside the previous 0..19 training/test operand range.",
+    "Alternate Russian prompt phrasing is used; semantic contamination checks are not present.",
+    "The candidate is the final M5.1.34 SFT checkpoint, not a validation-selected best checkpoint.",
+    "No general reasoning or intelligence claim follows from this fixed suite."
+  ]
+}

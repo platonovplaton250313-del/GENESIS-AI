@@ -1,0 +1,71 @@
+{
+  "status": "completed_research_only",
+  "optimizer_steps": 600,
+  "best_validation_step": 250,
+  "best_validation_loss": 1.812883264878217,
+  "heldout_instruction_test": {
+    "baseline": {
+      "loss": 4.257799442523696,
+      "perplexity": 70.65433333711452,
+      "supervised_tokens": 558,
+      "windows": 135,
+      "examples": 135,
+      "supervised_tokens_expected": 558,
+      "dataset_sha256": "134e1f0a0644e2e3e4f238dcbe6a7e423cc67201ca4a4079302e504ae10b87ae"
+    },
+    "best_validation_checkpoint": {
+      "loss": 1.844076183961711,
+      "perplexity": 6.32225648980678,
+      "supervised_tokens": 558,
+      "windows": 135,
+      "examples": 135,
+      "supervised_tokens_expected": 558,
+      "dataset_sha256": "134e1f0a0644e2e3e4f238dcbe6a7e423cc67201ca4a4079302e504ae10b87ae"
+    }
+  },
+  "fresh_generalization": {
+    "suite_sha256": "50e7cb10e518e2964e4330e022eaf5452e490d813b8a8ef5e46b0255007cd4c6",
+    "case_count": 120,
+    "baseline_passed": 0,
+    "candidate_passed": 0,
+    "baseline_perplexity": 482.3994714479343,
+    "candidate_perplexity": 488.9076570752073,
+    "paired_comparison": {
+      "paired_cases": 120,
+      "baseline_passed": 0,
+      "candidate_passed": 0,
+      "candidate_wins": 0,
+      "candidate_losses": 0,
+      "both_pass": 0,
+      "both_fail": 120,
+      "mcnemar_exact_two_sided_p": 1.0,
+      "baseline_wilson_95": {
+        "lower": 0.0,
+        "upper": 0.031019166418703486,
+        "method": "wilson_score_95"
+      },
+      "candidate_wilson_95": {
+        "lower": 0.0,
+        "upper": 0.031019166418703486,
+        "method": "wilson_score_95"
+      },
+      "note": "Same frozen cases, same tokenizer and greedy decoding; candidate adds M5.1.35 SFT updates to the baseline weights."
+    },
+    "baseline_training_manifest_sha256": "e8960b14cff6dd081f7b67f8ca8e4d99d2aa91a39ac2cda603e94dc1db827b74",
+    "candidate_training_manifest_sha256": "9b4f42829d181e4b20353490f87d535a51ec9dcbe02f1d68370ab57049a95674",
+    "both_separation_checks": [
+      "passed",
+      "passed"
+    ]
+  },
+  "report": "artifacts/experiments/m5_1_35_balanced_arithmetic_sft/experiment_report.json",
+  "final_decontamination_report": "data/experiments/m5_1_35_fresh_generalization/decontamination_report_final_v2.json",
+  "final_decontamination": {
+    "status": "passed",
+    "prior_unique_expression_count": 2849,
+    "new_suite_unique_expression_count": 120,
+    "overlap_count": 0,
+    "source_count": 22,
+    "m5_1_35_sft_split_sources_included": 3
+  }
+}

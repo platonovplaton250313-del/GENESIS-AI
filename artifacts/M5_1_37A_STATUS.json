@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "milestone": "M5.1.37-A",
+  "status": "completed_research_only",
+  "dataset_registry": "data/research/dataset_source_registry_m5_1_37.json",
+  "candidate_count": 7,
+  "candidates": [
+    {
+      "id": "OpenAssistant/oasst1",
+      "license": "Apache-2.0",
+      "status": "candidate_pending_sample_audit"
+    },
+    {
+      "id": "SonexaAI/ru_eng-dataset",
+      "license": "CC-BY-4.0",
+      "status": "candidate_pending_sample_audit"
+    },
+    {
+      "id": "IlyaGusev/ru_turbo_alpaca",
+      "license": "CC-BY-4.0",
+      "status": "deferred_supplement"
+    },
+    {
+      "id": "HuggingFaceFW/fineweb-edu",
+      "license": "ODC-By-1.0",
+      "status": "blocked_pending_legal_provenance_review"
+    },
+    {
+      "id": "HuggingFaceTB/smollm-corpus",
+      "license": "ODC-By",
+      "status": "deferred_resource_and_provenance"
+    },
+    {
+      "id": "d0rj/ru-instruct",
+      "license": "Apache-2.0",
+      "status": "deferred_pending_provenance_and_quality_audit"
+    },
+    {
+      "id": "pinzhenchen/alpaca-cleaned-ru",
+      "license": "CC-BY-NC-4.0",
+      "status": "excluded_noncommercial_license"
+    }
+  ],
+  "ingestion": {
+    "datasets_downloaded": 0,
+    "rows_imported": 0,
+    "training_authorized": false,
+    "reason": "Metadata review only; sample-level safety, quality, provenance and licence checks remain incomplete"
+  },
+  "tests": {
+    "full_suite": 155,
+    "failures": 0,
+    "resource_warning_as_error": true,
+    "compileall": "passed",
+    "new_registry_tests": 2
+  },
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "cuda_available": false
+  },
+  "training": {
+    "optimizer_steps": 0,
+    "weights_changed": false,
+    "new_checkpoints": 0
+  },
+  "next": "M5.1.37-B — bounded sample audit and ingestion-gate implementation"
+}

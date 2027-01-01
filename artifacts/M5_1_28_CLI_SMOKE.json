@@ -1,0 +1,18 @@
+{
+  "milestone": "M5.1.28-C",
+  "status": "passed_pipeline_smoke_only",
+  "command": "python -m genesis_model.independent_benchmark",
+  "checkpoint": "temporary random GENESIS V1 Safetensors checkpoint; deleted after run",
+  "suite": "data/benchmark/independent_v1.jsonl",
+  "suite_sha256": "3855eea9748efe0e1d68b6e3c2facb37cdc5ad531601cfcaa4fec7045752864b",
+  "cases_completed": 12,
+  "training_separation": "passed",
+  "temporary_training_manifest_sha256": "422ad34042eb6bb73bd8675017403d3be9514a4588ec9e533f34722afadc36ec",
+  "heldout_text": "data/benchmark/heldout_lm_v1.txt",
+  "heldout_token_count": 389,
+  "report_written_in_tempdir": true,
+  "temporary_checkpoint_and_report_deleted": true,
+  "model_quality_score_retained": false,
+  "training_or_optimizer_steps": 0,
+  "weights_changed": false
+}

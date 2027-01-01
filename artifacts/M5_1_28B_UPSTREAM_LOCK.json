@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "project": "EleutherAI/lm-evaluation-harness",
+  "repository": "https://github.com/EleutherAI/lm-evaluation-harness",
+  "commit": "9da15d3c8b63e9558c30623c84eded26d27d6fb2",
+  "upstream_version": "0.4.14.dev0",
+  "license": "MIT",
+  "plugin_group": "lm_eval.models",
+  "genesis_alias": "genesis-native",
+  "genesis_target": "genesis_model.lm_eval_adapter:GenesisLM",
+  "runtime_verified": false,
+  "reason": "lm-eval not installed; DNS resolution to GitHub and PyPI failed",
+  "sources": [
+    "https://raw.githubusercontent.com/EleutherAI/lm-evaluation-harness/9da15d3c8b63e9558c30623c84eded26d27d6fb2/lm_eval/api/registry.py",
+    "https://raw.githubusercontent.com/EleutherAI/lm-evaluation-harness/9da15d3c8b63e9558c30623c84eded26d27d6fb2/lm_eval/api/model.py",
+    "https://raw.githubusercontent.com/EleutherAI/lm-evaluation-harness/9da15d3c8b63e9558c30623c84eded26d27d6fb2/pyproject.toml"
+  ]
+}

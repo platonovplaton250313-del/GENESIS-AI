@@ -1,0 +1,43 @@
+{
+  "dependency": "lighteval==0.13.0",
+  "repository": "https://github.com/huggingface/lighteval",
+  "tag": "v0.13.0",
+  "license": "MIT",
+  "official_custom_model_docs": "https://huggingface.co/docs/lighteval/v0.13.0/evaluating-a-custom-model",
+  "source_files": [
+    "https://github.com/huggingface/lighteval/blob/v0.13.0/src/lighteval/models/abstract_model.py",
+    "https://github.com/huggingface/lighteval/blob/v0.13.0/src/lighteval/main_custom.py"
+  ],
+  "checked_contract": {
+    "abstract_methods": [
+      "greedy_until",
+      "loglikelihood",
+      "loglikelihood_rolling"
+    ],
+    "abstract_properties": [
+      "tokenizer",
+      "add_special_tokens",
+      "max_length"
+    ],
+    "doc_fields": [
+      "query",
+      "choices",
+      "unconditioned_query",
+      "use_logits",
+      "generation_size",
+      "stop_sequences",
+      "generation_grammar"
+    ],
+    "response_fields": [
+      "text",
+      "logprobs",
+      "unconditioned_logprobs",
+      "argmax_logits_eq_gold",
+      "input_tokens",
+      "output_tokens",
+      "logits"
+    ]
+  },
+  "runtime_status": "not_installed_dns_unavailable",
+  "no_upstream_source_copied": true
+}

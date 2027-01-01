@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "experiment": "M5.1.36 tokenizer/context diagnostic",
+  "training_policy": "Both tokenizers are fitted on train split only; validation/test/fresh_eval are encode-only.",
+  "data": {
+    "train": {
+      "path": "/mnt/data/genesis_ai_m5_1_36/GENESIS_AI/data/experiments/m5_1_35_balanced_arithmetic_sft/train.jsonl",
+      "sha256": "3d55420550b2129812edd2e7cec5979d042556ab668a28b9173dca4a111112f0",
+      "examples": 450
+    },
+    "validation": {
+      "path": "/mnt/data/genesis_ai_m5_1_36/GENESIS_AI/data/experiments/m5_1_35_balanced_arithmetic_sft/validation.jsonl",
+      "sha256": "adcdae72cbc7f2783752f4ec71b87f3b432bd68ec7b52aa06781b3ba481ad902",
+      "examples": 135
+    },
+    "test": {
+      "path": "/mnt/data/genesis_ai_m5_1_36/GENESIS_AI/data/experiments/m5_1_35_balanced_arithmetic_sft/test.jsonl",
+      "sha256": "134e1f0a0644e2e3e4f238dcbe6a7e423cc67201ca4a4079302e504ae10b87ae",
+      "examples": 135
+    },
+    "fresh_eval": {
+      "path": "/mnt/data/genesis_ai_m5_1_36/GENESIS_AI/data/experiments/m5_1_35_fresh_generalization/fresh_arithmetic_generalization_v2.jsonl",
+      "sha256": "50e7cb10e518e2964e4330e022eaf5452e490d813b8a8ef5e46b0255007cd4c6",
+      "examples": 120
+    }
+  },
+  "tokenizers": {
+    "character": {
+      "train": {
+        "vocab_size": 22,
+        "examples": 450,
+        "encodable_examples": 450,
+        "oov_examples": 0,
+        "oov_example_rate": 0.0,
+        "token_length": {
+          "min": 18,
+          "median": 20.0,
+          "p90": 22,
+          "max": 22,
+          "mean": 20.2156
+        },
+        "prompt_token_length": {
+          "min": 16,
+          "median": 16.0,
+          "p90": 16,
+          "max": 16,
+          "mean": 16.0
+        },
+        "context_coverage": {
+          "64": 1.0,
+          "128": 1.0,
+          "256": 1.0
+        },
+        "unknown_prompt_examples": 0,
+        "unknown_character_count_per_pass": 0,
+        "unknown_character_rate_per_pass": 0.0,
+        "encode_examples_per_second": 971584.395,
+        "encode_tokens_per_second": 19641118.315
+      },
+      "validation": {
+        "vocab_size": 22,
+        "examples": 135,
+        "encodable_examples": 135,
+        "oov_examples": 0,
+        "oov_example_rate": 0.0,
+        "token_length": {
+          "min": 18,
+          "median": 20.0,
+          "p90": 22,
+          "max": 22,
+          "mean": 20.1556
+        },
+        "prompt_token_length": {
+          "min": 16,
+          "median": 16.0,
+          "p90": 16,
+          "max": 16,
+          "mean": 16.0
+        },
+        "context_coverage": {
+          "64": 1.0,
+          "128": 1.0,
+          "256": 1.0
+        },
+        "unknown_prompt_examples": 0,
+        "unknown_character_count_per_pass": 0,
+        "unknown_character_rate_per_pass": 0.0,
+        "encode_examples_per_second": 1026730.485,
+        "encode_tokens_per_second": 20694323.322
+      },
+      "test": {
+        "vocab_size": 22,
+        "examples": 135,
+        "encodable_examples": 135,
+        "oov_examples": 0,
+        "oov_example_rate": 0.0,
+        "token_length": {
+          "min": 18,
+          "median": 20.0,
+          "p90": 22,
+          "max": 22,
+          "mean": 20.1333
+        },
+        "prompt_token_length": {
+          "min": 16,
+          "median": 16.0,
+          "p90": 16,
+          "max": 16,
+          "mean": 16.0
+        },
+        "context_coverage": {
+          "64": 1.0,
+          "128": 1.0,
+          "256": 1.0
+        },
+        "unknown_prompt_examples": 0,
+        "unknown_character_count_per_pass": 0,
+        "unknown_character_rate_per_pass": 0.0,
+        "encode_examples_per_second": 849482.235,
+        "encode_tokens_per_second": 17102909.006
+      },
+      "fresh_eval": {
+        "vocab_size": 22,
+        "examples": 120,
+        "encodable_examples": 0,
+        "oov_examples": 120,
+        "oov_example_rate": 1.0,
+        "token_length": null,
+        "prompt_token_length": null,
+        "context_coverage": {
+          "64": 0.0,
+          "128": 0.0,
+          "256": 0.0
+        },
+        "unknown_prompt_examples": 120,
+        "unknown_character_count_per_pass": 6040,
+        "unknown_character_rate_per_pass": 0.61758691,
+        "encode_examples_per_second": 225300.354,
+        "encode_tokens_per_second": 0.0
+      }
+    },
+    "byte_bpe": {
+      "train": {
+        "vocab_size": 384,
+        "examples": 450,
+        "encodable_examples": 450,
+        "oov_examples": 0,
+        "oov_example_rate": 0.0,
+        "token_length": {
+          "min": 3,
+          "median": 5.0,
+          "p90": 7,
+          "max": 9,
+          "mean": 5.2578
+        },
+        "prompt_token_length": {
+          "min": 2,
+          "median": 3.0,
+          "p90": 4,
+          "max": 4,
+          "mean": 2.9667
+        },
+        "context_coverage": {
+          "64": 1.0,
+          "128": 1.0,
+          "256": 1.0
+        },
+        "unknown_prompt_examples": 0,
+        "unknown_character_count_per_pass": 0,
+        "unknown_character_rate_per_pass": 0.0,
+        "encode_examples_per_second": 8628.778,
+        "encode_tokens_per_second": 45368.198
+      },
+      "validation": {
+        "vocab_size": 384,
+        "examples": 135,
+        "encodable_examples": 135,
+        "oov_examples": 0,
+        "oov_example_rate": 0.0,
+        "token_length": {
+          "min": 5,
+          "median": 8.0,
+          "p90": 11,
+          "max": 11,
+          "mean": 8.5481
+        },
+        "prompt_token_length": {
+          "min": 4,
+          "median": 6.0,
+          "p90": 6,
+          "max": 6,
+          "mean": 5.7556
+        },
+        "context_coverage": {
+          "64": 1.0,
+          "128": 1.0,
+          "256": 1.0
+        },
+        "unknown_prompt_examples": 0,
+        "unknown_character_count_per_pass": 0,
+        "unknown_character_rate_per_pass": 0.0,
+        "encode_examples_per_second": 6354.161,
+        "encode_tokens_per_second": 54316.312
+      },
+      "test": {
+        "vocab_size": 384,
+        "examples": 135,
+        "encodable_examples": 135,
+        "oov_examples": 0,
+        "oov_example_rate": 0.0,
+        "token_length": {
+          "min": 6,
+          "median": 8.0,
+          "p90": 11,
+          "max": 11,
+          "mean": 8.6889
+        },
+        "prompt_token_length": {
+          "min": 4,
+          "median": 6.0,
+          "p90": 6,
+          "max": 6,
+          "mean": 5.8741
+        },
+        "context_coverage": {
+          "64": 1.0,
+          "128": 1.0,
+          "256": 1.0
+        },
+        "unknown_prompt_examples": 0,
+        "unknown_character_count_per_pass": 0,
+        "unknown_character_rate_per_pass": 0.0,
+        "encode_examples_per_second": 7160.257,
+        "encode_tokens_per_second": 62214.68
+      },
+      "fresh_eval": {
+        "vocab_size": 384,
+        "examples": 120,
+        "encodable_examples": 120,
+        "oov_examples": 0,
+        "oov_example_rate": 0.0,
+        "token_length": {
+          "min": 90,
+          "median": 112.5,
+          "p90": 121,
+          "max": 121,
+          "mean": 108.6417
+        },
+        "prompt_token_length": {
+          "min": 89,
+          "median": 111.0,
+          "p90": 117,
+          "max": 117,
+          "mean": 106.0667
+        },
+        "context_coverage": {
+          "64": 0.0,
+          "128": 1.0,
+          "256": 1.0
+        },
+        "unknown_prompt_examples": 0,
+        "unknown_character_count_per_pass": 0,
+        "unknown_character_rate_per_pass": 0.0,
+        "encode_examples_per_second": 743.886,
+        "encode_tokens_per_second": 80816.991
+      }
+    }
+  },
+  "parameter_matched_models": {
+    "block_size": 64,
+    "n_heads": 4,
+    "n_layers": 1,
+    "character_d_model": 52,
+    "byte_bpe_d_model": 40,
+    "character_parameters": 37804,
+    "byte_bpe_parameters": 37800,
+    "absolute_parameter_difference": 4,
+    "relative_parameter_difference": 0.00010581,
+    "within_5_percent": true
+  },
+  "tokenizer_artifacts": {
+    "character": {
+      "path": "character_tokenizer_train_only.json",
+      "sha256": "c5cbec103bf292fb68d8cf9cc60947ad5cf7c4ca2d32404b0acecc3783257384"
+    },
+    "byte_bpe": {
+      "path": "byte_bpe_tokenizer_train_only.json",
+      "sha256": "c3f739bca222a7f3dd4c5cf4fca674275e55713233cf41979932ed6047896ea7"
+    }
+  },
+  "training_performed": false,
+  "weights_changed": false,
+  "checkpoint_created": false,
+  "limitations": [
+    "This is a tokenizer/context diagnostic, not a model-quality benchmark.",
+    "Character tokenizer reports unknown characters rather than fitting on held-out data.",
+    "Encoding throughput is a local microbenchmark and is not end-to-end inference latency."
+  ]
+}

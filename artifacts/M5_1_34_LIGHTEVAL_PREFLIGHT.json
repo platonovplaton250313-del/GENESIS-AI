@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "checked_utc": "2026-12-29T19:09:11.337927+00:00",
+  "runtime": "lighteval",
+  "status": "blocked",
+  "reason": "LightEval is not installed; custom model loading cannot be verified",
+  "expected_version_range": ">=0.13.0,<0.13.1",
+  "installed_version": null,
+  "cli_found": false,
+  "adapter": {
+    "imported": false,
+    "runtime_available": false,
+    "class_concrete": false,
+    "required_methods": [
+      "greedy_until",
+      "loglikelihood",
+      "loglikelihood_rolling"
+    ],
+    "required_properties": [
+      "tokenizer",
+      "add_special_tokens",
+      "max_length"
+    ],
+    "issues": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "import_version": "0.1.7",
+  "distribution_version": "0.1.7",
+  "entry_points": [
+    {
+      "group": "lm_eval.models",
+      "name": "genesis-native",
+      "value": "genesis_model.lm_eval_adapter:GenesisLM"
+    }
+  ],
+  "extras": [
+    "evaluation",
+    "evaluation-lighteval",
+    "memory-faiss"
+  ],
+  "lighteval_requirement": "lighteval==0.13.0; extra == \"evaluation-lighteval\""
+}

@@ -1,0 +1,11 @@
+{
+  "imported_version": "0.1.4",
+  "distribution_version": "0.1.4",
+  "benchmark_version": "1.2.0",
+  "entry_points": [
+    {
+      "name": "genesis-native",
+      "value": "genesis_model.lm_eval_adapter:GenesisLM"
+    }
+  ]
+}

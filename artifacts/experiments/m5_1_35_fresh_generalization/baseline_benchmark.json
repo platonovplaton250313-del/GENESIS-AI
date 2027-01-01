@@ -1,0 +1,1517 @@
+{
+  "benchmark_version": "1.2.0",
+  "suite_name": "fresh_arithmetic_generalization_v2.jsonl",
+  "suite_sha256": "50e7cb10e518e2964e4330e022eaf5452e490d813b8a8ef5e46b0255007cd4c6",
+  "checkpoint_sha256": "ac96aee5b8bb82ab89240ea1d0a391dc6a1ecf8ef679c37f961ca61a055fe917",
+  "tokenizer_sha256": "68b7a7d2e79babfd5e3f8e4554490f8d86fa1693fc73a1b4d292e495150b282d",
+  "device": "cpu",
+  "decoding": "greedy",
+  "case_count": 120,
+  "passed_cases": 0,
+  "pass_rate": 0.0,
+  "sample_size": 120,
+  "confidence_interval_95": {
+    "lower": 0.0,
+    "upper": 0.031019166418703486,
+    "method": "wilson_score_95"
+  },
+  "categories": {
+    "math": {
+      "passed": 0,
+      "total": 120,
+      "sample_size": 120,
+      "pass_rate": 0.0,
+      "confidence_interval_95": {
+        "lower": 0.0,
+        "upper": 0.031019166418703486,
+        "method": "wilson_score_95"
+      }
+    }
+  },
+  "generation_elapsed_seconds": 0.9781257960003131,
+  "elapsed_seconds": 1.453077113999825,
+  "perplexity": {
+    "text_sha256": "470bf6ab6952d047a293d274a75a047e2129b4ac3f8963d53a364eae8369aebd",
+    "token_count": 8990,
+    "mean_negative_log_likelihood": 5.649767657355286,
+    "perplexity": 284.2254204657555,
+    "perplexity_overflow": false,
+    "context_window": 64,
+    "scoring": "causal next-token; every target token scored once"
+  },
+  "perplexity_input_sha256": "470bf6ab6952d047a293d274a75a047e2129b4ac3f8963d53a364eae8369aebd",
+  "training_separation": {
+    "status": "passed",
+    "training_manifest_sha256": "e8960b14cff6dd081f7b67f8ca8e4d99d2aa91a39ac2cda603e94dc1db827b74",
+    "protected_splits": [
+      "train",
+      "validation"
+    ],
+    "evaluation_only_split": "test",
+    "evaluation_test_documents": 2,
+    "checked_files": [
+      {
+        "name": "fresh_arithmetic_generalization_v2.jsonl",
+        "sha256": "50e7cb10e518e2964e4330e022eaf5452e490d813b8a8ef5e46b0255007cd4c6",
+        "normalized_sha256": "79ad9b2bb4e7500fe752c68cbb1ba8b72ecd15afb5d025be723a50dee2e8fc17"
+      },
+      {
+        "name": "fresh_heldout_text_v2.txt",
+        "sha256": "470bf6ab6952d047a293d274a75a047e2129b4ac3f8963d53a364eae8369aebd",
+        "normalized_sha256": "cb1306d3fcc0dfb45b4f7b8b41966a50559ce32f01dfa11da20b2e2db1dc863a"
+      }
+    ],
+    "scope": "exact path, byte hash and normalized-document hash against train/validation documents; semantic overlap is not checked"
+  },
+  "training_manifest_sha256": "e8960b14cff6dd081f7b67f8ca8e4d99d2aa91a39ac2cda603e94dc1db827b74",
+  "results": [
+    {
+      "case_id": "m5-1-35-add-001",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-002",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-003",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-004",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-005",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-006",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-007",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-008",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-009",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-010",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-011",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-012",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-013",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-014",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-015",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-016",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-017",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-018",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-019",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-020",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-021",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-022",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-023",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-024",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-025",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-026",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-027",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-028",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-029",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-030",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-031",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-032",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-033",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-034",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-035",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-036",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-037",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-038",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-039",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-add-040",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-041",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-042",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-043",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-044",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-045",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-046",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-047",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-048",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-049",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-050",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-051",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-052",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-053",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-054",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-055",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-056",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-057",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-058",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-059",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-060",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-061",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-062",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-063",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-064",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-065",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-066",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-067",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-068",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-069",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-070",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-071",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-072",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-073",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-074",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-075",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-076",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-077",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-078",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-079",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-subtract-080",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-081",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-082",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-083",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-084",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-085",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-086",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-087",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-088",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-089",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-090",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-091",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-092",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-093",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-094",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-095",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-096",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-097",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-098",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-099",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-100",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-101",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-102",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-103",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-104",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-105",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-106",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-107",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-108",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-109",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-110",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-111",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-112",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-113",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-114",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-115",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-116",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-117",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-118",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-119",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "m5-1-35-multiply-120",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "",
+      "scoring_note": "normalized exact match",
+      "error": null
+    }
+  ],
+  "limitations": [
+    "Small GENESIS-authored benchmark; not a broad capability evaluation or certification.",
+    "Exact-answer and contains checks do not assess explanation quality.",
+    "Python scoring checks syntax only; generated code is parsed and never executed.",
+    "Perplexity uses a separate held-out UTF-8 text file and the current tokenizer.",
+    "A benchmark comparison requires the same suite, tokenizer, runtime, training manifest and held-out text hashes.",
+    "Wilson intervals are approximate binomial uncertainty summaries; the fixed small suite is not a random sample of all tasks."
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "generated_on": "2026-12-29",
+  "scope": "Exact numeric operation triples normalized for commutative addition and multiplication. All available .txt/.jsonl files under data/experiments are scanned, including the M5.1.35 train, validation and test JSONL files; the frozen evaluation suite and its held-out PPL text are excluded as targets, then the suite is parsed separately. Semantic/paraphrase overlap and embeddings-based similarity are not assessed.",
+  "evaluation_suite": {
+    "path": "data/experiments/m5_1_35_fresh_generalization/fresh_arithmetic_generalization_v2.jsonl",
+    "sha256": "50e7cb10e518e2964e4330e022eaf5452e490d813b8a8ef5e46b0255007cd4c6",
+    "case_count": 120,
+    "unique_expression_count": 120
+  },
+  "prior_sources": [
+    {
+      "path": "data/experiments/m5_1_32_arithmetic/independent_arithmetic_benchmark.jsonl",
+      "sha256": "b824bbdf8d88ca14f1963a0d50424193e15ff089108a4288b126e73ceeb147fd",
+      "new_expressions_detected": 40
+    },
+    {
+      "path": "data/experiments/m5_1_32_arithmetic/independent_heldout.txt",
+      "sha256": "25f0e2521cd625b34cea289f9a79ea218582c2c8933eb621cf32584b2d99c801",
+      "new_expressions_detected": 90
+    },
+    {
+      "path": "data/experiments/m5_1_32_arithmetic/test.txt",
+      "sha256": "f3c48ab51790b53410eea9fa434ec2cb417c6fcb591e3bf6478a3780a43d68ce",
+      "new_expressions_detected": 109
+    },
+    {
+      "path": "data/experiments/m5_1_32_arithmetic/train.txt",
+      "sha256": "41e5613c2306e03fe2858a4a1d8144b648f9fb88b97d3e25e76bbcbe220e87ca",
+      "new_expressions_detected": 890
+    },
+    {
+      "path": "data/experiments/m5_1_32_arithmetic/validation.txt",
+      "sha256": "1e7c4d853d4d543adffae610957052cb27f714dfa4fecc30c4cc2a274f336449",
+      "new_expressions_detected": 147
+    },
+    {
+      "path": "data/experiments/m5_1_33_arithmetic_sft/sft_arithmetic_benchmark.jsonl",
+      "sha256": "132577fd8962be27677d589a4f4348be8c9a84a82e557437a9876249f235d3e1",
+      "new_expressions_detected": 0
+    },
+    {
+      "path": "data/experiments/m5_1_33_arithmetic_sft/test.jsonl",
+      "sha256": "7e955dbed0da5dea933d2e472c57d50fd7eb8baf5d664f0fdf7fc84506d7bc0d",
+      "new_expressions_detected": 0
+    },
+    {
+      "path": "data/experiments/m5_1_33_arithmetic_sft/train.jsonl",
+      "sha256": "76bcacd2acdd66db38687d47d6babb0943f160dea7e824dd2b2c4bf385890e37",
+      "new_expressions_detected": 0
+    },
+    {
+      "path": "data/experiments/m5_1_33_arithmetic_sft/validation.jsonl",
+      "sha256": "5a0678f75fb9986bf5bae34b80612cf186064cab34486ac2395162a059087328",
+      "new_expressions_detected": 0
+    },
+    {
+      "path": "data/experiments/m5_1_34_compact_arithmetic_sft/compact_arithmetic_benchmark.jsonl",
+      "sha256": "237467ee33e8d5285ca49a04e17be5385f9ff5f03094359f796962225865b0b5",
+      "new_expressions_detected": 78
+    },
+    {
+      "path": "data/experiments/m5_1_34_compact_arithmetic_sft/independent_heldout.txt",
+      "sha256": "7d883c2a67c307bd1d74e9deaab49376c36c8cc003e93579186eb22320c6a20d",
+      "new_expressions_detected": 76
+    },
+    {
+      "path": "data/experiments/m5_1_34_compact_arithmetic_sft/pretraining_test.txt",
+      "sha256": "f3c48ab51790b53410eea9fa434ec2cb417c6fcb591e3bf6478a3780a43d68ce",
+      "new_expressions_detected": 0
+    },
+    {
+      "path": "data/experiments/m5_1_34_compact_arithmetic_sft/pretraining_train.txt",
+      "sha256": "41e5613c2306e03fe2858a4a1d8144b648f9fb88b97d3e25e76bbcbe220e87ca",
+      "new_expressions_detected": 0
+    },
+    {
+      "path": "data/experiments/m5_1_34_compact_arithmetic_sft/pretraining_validation.txt",
+      "sha256": "1e7c4d853d4d543adffae610957052cb27f714dfa4fecc30c4cc2a274f336449",
+      "new_expressions_detected": 0
+    },
+    {
+      "path": "data/experiments/m5_1_34_compact_arithmetic_sft/test.jsonl",
+      "sha256": "f030dff9a76d9fab1c242f64da2400b625f727c461905c15c7cbdb8b5ad5927a",
+      "new_expressions_detected": 0
+    },
+    {
+      "path": "data/experiments/m5_1_34_compact_arithmetic_sft/train.jsonl",
+      "sha256": "4d7450527b97d06b8642bb4acf0cd58da4f40c27431f3b47f3999bffb74438c3",
+      "new_expressions_detected": 621
+    },
+    {
+      "path": "data/experiments/m5_1_34_compact_arithmetic_sft/validation.jsonl",
+      "sha256": "18c6945eb202bea1f65f45ca634468450d6c30b3b98adf0757ba95e7a1e5c78b",
+      "new_expressions_detected": 78
+    },
+    {
+      "path": "data/experiments/m5_1_35_balanced_arithmetic_sft/test.jsonl",
+      "sha256": "134e1f0a0644e2e3e4f238dcbe6a7e423cc67201ca4a4079302e504ae10b87ae",
+      "new_expressions_detected": 135
+    },
+    {
+      "path": "data/experiments/m5_1_35_balanced_arithmetic_sft/train.jsonl",
+      "sha256": "3d55420550b2129812edd2e7cec5979d042556ab668a28b9173dca4a111112f0",
+      "new_expressions_detected": 450
+    },
+    {
+      "path": "data/experiments/m5_1_35_balanced_arithmetic_sft/validation.jsonl",
+      "sha256": "adcdae72cbc7f2783752f4ec71b87f3b432bd68ec7b52aa06781b3ba481ad902",
+      "new_expressions_detected": 135
+    },
+    {
+      "path": "data/experiments/m5_1_35_fresh_generalization/fresh_arithmetic_generalization.jsonl",
+      "sha256": "0b8d848949e89fccfe4f27d53c4311cc5cfb990483aea2e6b8456535c7bc7768",
+      "new_expressions_detected": 0
+    },
+    {
+      "path": "data/experiments/m5_1_35_fresh_generalization/fresh_heldout_text.txt",
+      "sha256": "470bf6ab6952d047a293d274a75a047e2129b4ac3f8963d53a364eae8369aebd",
+      "new_expressions_detected": 0
+    }
+  ],
+  "prior_unique_expression_count": 2849,
+  "overlap_count": 0,
+  "overlap_examples": [],
+  "included_m5_1_35_sft_splits": [
+    "data/experiments/m5_1_35_balanced_arithmetic_sft/test.jsonl",
+    "data/experiments/m5_1_35_balanced_arithmetic_sft/train.jsonl",
+    "data/experiments/m5_1_35_balanced_arithmetic_sft/validation.jsonl"
+  ],
+  "limitations": [
+    "Only exact operation triples are detected.",
+    "Addition and multiplication operands are order-normalized.",
+    "Subtraction order is preserved.",
+    "Semantic paraphrase overlap is not detected.",
+    "Training sources are scanned as they exist at report generation time; future corpus changes require re-running this audit."
+  ]
+}

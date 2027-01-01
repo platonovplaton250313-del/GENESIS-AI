@@ -1,0 +1,12 @@
+{
+  "milestone": "M5.1.31-B",
+  "archive_packaging": "passed",
+  "zip_crc_test": "passed",
+  "project_integrity_manifest_files": 172,
+  "integrity_failures_before_final_repack": 0,
+  "extracted_project_full_unittest": "passed",
+  "extracted_project_tests_passed": 126,
+  "external_lighteval_runtime": "blocked_not_installed",
+  "note": "The final archive is rebuilt after this record and the integrity manifest; final archive is separately verified in the session.",
+  "integrity_failures_after_final_repack": 0
+}

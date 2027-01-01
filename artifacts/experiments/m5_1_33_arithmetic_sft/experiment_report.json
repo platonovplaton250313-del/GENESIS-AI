@@ -1,0 +1,373 @@
+{
+  "experiment": "M5.1.33 assistant-only arithmetic SFT",
+  "status": "completed",
+  "purpose": "Research-only SFT experiment using deterministic original arithmetic tasks.",
+  "dataset": {
+    "train_examples": 900,
+    "validation_examples": 150,
+    "test_examples": 150,
+    "benchmark_cases": 40,
+    "source": "GENESIS-generated synthetic arithmetic pairs; CC0-1.0; no third-party text",
+    "split_relationship": "SFT train reuses the LM-pretraining train split; validation/test are disjoint and were not used for optimizer updates in either phase.",
+    "train_sha256": "76bcacd2acdd66db38687d47d6babb0943f160dea7e824dd2b2c4bf385890e37",
+    "validation_sha256": "5a0678f75fb9986bf5bae34b80612cf186064cab34486ac2395162a059087328",
+    "test_sha256": "7e955dbed0da5dea933d2e472c57d50fd7eb8baf5d664f0fdf7fc84506d7bc0d"
+  },
+  "config": {
+    "steps": 1200,
+    "batch_size": 8,
+    "learning_rate": 0.0003,
+    "gradient_accumulation_steps": 1,
+    "eval_interval": 50,
+    "checkpoint_interval": 100,
+    "lr_scheduler": "cosine",
+    "warmup_steps": 10,
+    "seed": 20261230,
+    "mixed_precision": "none",
+    "weight_decay": 0.01,
+    "deterministic_algorithms": true
+  },
+  "base_checkpoint_sha256": "fd316798edf3115af33aac132fdaf2902d2c35f6d91d8c20f42dfea65b4ccc7d",
+  "sft_checkpoint": "/mnt/data/genesis_ai_current/GENESIS_AI/artifacts/experiments/m5_1_33_arithmetic_sft/genesis_sft.safetensors",
+  "sft_checkpoint_sha256": "5a615ad409e8524f795f3b3d72c8bc37b09d21ee1d13ee993b1babb44a56752d",
+  "parameters": 23840,
+  "optimizer_steps": 1200,
+  "train_supervised_assistant_tokens": 3427,
+  "validation_metrics": [
+    {
+      "loss": 3.363053264347374,
+      "perplexity": 28.87722621853352,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 1,
+      "learning_rate": 2.9999999999999997e-05,
+      "elapsed_seconds": 0.19064392100062832,
+      "approximate_input_tokens_per_second": 2685.635069362178
+    },
+    {
+      "loss": 2.457032024437654,
+      "perplexity": 11.67012344753726,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 50,
+      "learning_rate": 0.00029262099626517024,
+      "elapsed_seconds": 1.0955002970003989,
+      "approximate_input_tokens_per_second": 23368.31863039712
+    },
+    {
+      "loss": 2.145903103740503,
+      "perplexity": 8.54975907116479,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 100,
+      "learning_rate": 0.0002628923756204699,
+      "elapsed_seconds": 1.9393409439999232,
+      "approximate_input_tokens_per_second": 26400.721419514375
+    },
+    {
+      "loss": 2.223904477789047,
+      "perplexity": 9.24335095881054,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 150,
+      "learning_rate": 0.00021500458978309335,
+      "elapsed_seconds": 3.115162302000499,
+      "approximate_input_tokens_per_second": 24653.611129885743
+    },
+    {
+      "loss": 2.277957537495498,
+      "perplexity": 9.756732284956902,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 200,
+      "learning_rate": 0.00015666057005334297,
+      "elapsed_seconds": 3.9495872280003823,
+      "approximate_input_tokens_per_second": 25926.759959633455
+    },
+    {
+      "loss": 2.3436450349523668,
+      "perplexity": 10.419145580727116,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 250,
+      "learning_rate": 9.724517246294183e-05,
+      "elapsed_seconds": 4.914220995000505,
+      "approximate_input_tokens_per_second": 26046.85465513682
+    },
+    {
+      "loss": 2.377142145278606,
+      "perplexity": 10.774068102887565,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 300,
+      "learning_rate": 4.631558822079728e-05,
+      "elapsed_seconds": 5.98749779300033,
+      "approximate_input_tokens_per_second": 25653.4541323031
+    },
+    {
+      "loss": 2.3806846226360783,
+      "perplexity": 10.81230267776353,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 350,
+      "learning_rate": 1.2064033394331113e-05,
+      "elapsed_seconds": 6.988856861000386,
+      "approximate_input_tokens_per_second": 25640.81702688489
+    },
+    {
+      "loss": 2.382265138287916,
+      "perplexity": 10.829405203222512,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 400,
+      "learning_rate": 0.0,
+      "elapsed_seconds": 7.8444249829999535,
+      "approximate_input_tokens_per_second": 26107.713496378936
+    },
+    {
+      "loss": 2.3967280489333134,
+      "perplexity": 10.987168027833315,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 450,
+      "learning_rate": 0.00020991027754997625,
+      "elapsed_seconds": 0.5756049170004189,
+      "approximate_input_tokens_per_second": 44474.95016791416
+    },
+    {
+      "loss": 2.421360857943271,
+      "perplexity": 11.261173749881225,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 500,
+      "learning_rate": 0.00019127363554667987,
+      "elapsed_seconds": 1.1522694850000335,
+      "approximate_input_tokens_per_second": 44434.05007813646
+    },
+    {
+      "loss": 2.367263807472608,
+      "perplexity": 10.668162167131056,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 550,
+      "learning_rate": 0.00017191768200952408,
+      "elapsed_seconds": 1.6957977109996136,
+      "approximate_input_tokens_per_second": 45288.42060691843
+    },
+    {
+      "loss": 2.635852553320269,
+      "perplexity": 13.955204949267802,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 600,
+      "learning_rate": 0.0001521797499706904,
+      "elapsed_seconds": 2.2278709680003885,
+      "approximate_input_tokens_per_second": 45963.1645956177
+    },
+    {
+      "loss": 2.7407110904125456,
+      "perplexity": 15.498001659383148,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 650,
+      "learning_rate": 0.00013240382953383755,
+      "elapsed_seconds": 3.021187184000155,
+      "approximate_input_tokens_per_second": 42367.45100663496
+    },
+    {
+      "loss": 2.587219907882366,
+      "perplexity": 13.292765074845764,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 700,
+      "learning_rate": 0.00011293457285946703,
+      "elapsed_seconds": 3.74285601199972,
+      "approximate_input_tokens_per_second": 41038.180338103666
+    },
+    {
+      "loss": 2.526054487160757,
+      "perplexity": 12.504073699313127,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 750,
+      "learning_rate": 9.411128761204915e-05,
+      "elapsed_seconds": 4.681392278000203,
+      "approximate_input_tokens_per_second": 38279.210405446014
+    },
+    {
+      "loss": 2.428567152496771,
+      "perplexity": 11.342618188794159,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 800,
+      "learning_rate": 7.626202355032849e-05,
+      "elapsed_seconds": 5.3915420000003,
+      "approximate_input_tokens_per_second": 37985.42235226742
+    },
+    {
+      "loss": 2.490202988293154,
+      "perplexity": 12.063724666802381,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 850,
+      "learning_rate": 5.96978553189405e-05,
+      "elapsed_seconds": 6.246166576000178,
+      "approximate_input_tokens_per_second": 36886.62433135748
+    },
+    {
+      "loss": 2.395782582303311,
+      "perplexity": 10.976784936311503,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 900,
+      "learning_rate": 4.470746108010208e-05,
+      "elapsed_seconds": 7.007073767999827,
+      "approximate_input_tokens_per_second": 36534.50905128338
+    },
+    {
+      "loss": 2.4377481785226376,
+      "perplexity": 11.4472345695917,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 950,
+      "learning_rate": 3.155209146827467e-05,
+      "elapsed_seconds": 7.821981072999733,
+      "approximate_input_tokens_per_second": 36001.10986870571
+    },
+    {
+      "loss": 2.4651341607384647,
+      "perplexity": 11.765060455303596,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 1000,
+      "learning_rate": 2.0461016548201343e-05,
+      "elapsed_seconds": 8.74288995400002,
+      "approximate_input_tokens_per_second": 35137.123035553115
+    },
+    {
+      "loss": 2.476916979390679,
+      "perplexity": 11.904505946226129,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 1050,
+      "learning_rate": 1.1627530126139817e-05,
+      "elapsed_seconds": 9.489978085000075,
+      "approximate_input_tokens_per_second": 35068.5741335932
+    },
+    {
+      "loss": 2.4777248835732752,
+      "perplexity": 11.914127532508388,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 1100,
+      "learning_rate": 5.205581050632701e-06,
+      "elapsed_seconds": 10.21792631399967,
+      "approximate_input_tokens_per_second": 35075.61015672555
+    },
+    {
+      "loss": 2.4762715109696627,
+      "perplexity": 11.896824442920641,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 1150,
+      "learning_rate": 1.3070902120664527e-06,
+      "elapsed_seconds": 11.125095882000096,
+      "approximate_input_tokens_per_second": 34516.556447957875
+    },
+    {
+      "loss": 2.4759563960082143,
+      "perplexity": 11.893076166145013,
+      "supervised_tokens": 564,
+      "windows": 300,
+      "step": 1200,
+      "learning_rate": 0.0,
+      "elapsed_seconds": 12.032014387000345,
+      "approximate_input_tokens_per_second": 34042.512485901025
+    }
+  ],
+  "test_metrics": {
+    "loss": 2.5035526816678004,
+    "perplexity": 12.225851455751451,
+    "supervised_tokens": 557,
+    "windows": 300
+  },
+  "pre_sft": {
+    "exact_accuracy": 0.0,
+    "perplexity": 2.399841794308164
+  },
+  "post_sft": {
+    "exact_accuracy": 0.025,
+    "perplexity": 6.306762974999708
+  },
+  "paired_comparison": {
+    "suite_sha256": "132577fd8962be27677d589a4f4348be8c9a84a82e557437a9876249f235d3e1",
+    "tokenizer_sha256": "68b7a7d2e79babfd5e3f8e4554490f8d86fa1693fc73a1b4d292e495150b282d",
+    "ranking": [
+      {
+        "checkpoint_sha256": "5a615ad409e8524f795f3b3d72c8bc37b09d21ee1d13ee993b1babb44a56752d",
+        "pass_rate": 0.025,
+        "passed_cases": 1,
+        "case_count": 40,
+        "confidence_interval_95": {
+          "lower": 0.0044268315026814095,
+          "upper": 0.1288136896347409,
+          "method": "wilson_score_95"
+        }
+      },
+      {
+        "checkpoint_sha256": "fd316798edf3115af33aac132fdaf2902d2c35f6d91d8c20f42dfea65b4ccc7d",
+        "pass_rate": 0.0,
+        "passed_cases": 0,
+        "case_count": 40,
+        "confidence_interval_95": {
+          "lower": 0.0,
+          "upper": 0.08762160119728664,
+          "method": "wilson_score_95"
+        }
+      }
+    ],
+    "paired_comparisons_vs_first_report": [
+      {
+        "baseline_checkpoint_sha256": "fd316798edf3115af33aac132fdaf2902d2c35f6d91d8c20f42dfea65b4ccc7d",
+        "candidate_checkpoint_sha256": "5a615ad409e8524f795f3b3d72c8bc37b09d21ee1d13ee993b1babb44a56752d",
+        "paired_cases": 40,
+        "both_pass": 0,
+        "both_fail": 39,
+        "candidate_wins": 1,
+        "candidate_losses": 0,
+        "discordant_cases": 1,
+        "mcnemar_exact_two_sided_p": 1.0
+      }
+    ],
+    "statistical_notes": [
+      "Wilson score intervals summarize approximate binomial uncertainty for each fixed-suite pass rate.",
+      "Exact McNemar tests use paired per-case binary outcomes; small discordant counts have low power.",
+      "These fixed GENESIS-authored cases are not a random representative sample of all user tasks.",
+      "A statistically significant result on this suite does not establish general intelligence improvement."
+    ],
+    "warning": "Ranking applies only to this fixed synthetic suite; it is not a general intelligence score."
+  },
+  "operation_metrics": {
+    "-": {
+      "passed": 1,
+      "total": 19,
+      "accuracy": 0.05263157894736842
+    },
+    "*": {
+      "passed": 0,
+      "total": 10,
+      "accuracy": 0.0
+    },
+    "+": {
+      "passed": 0,
+      "total": 11,
+      "accuracy": 0.0
+    }
+  },
+  "limitations": [
+    "The task distribution is synthetic integer arithmetic only.",
+    "This experiment cannot establish broad mathematics, reasoning or general intelligence.",
+    "The SFT training split reuses the LM-pretraining train set; the SFT validation/test splits are held out from weight updates.",
+    "The 40-question test is small and hand-constructed from deterministic generators."
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "stage": "M5.1.35",
+  "status": "passed_research_only",
+  "architecture": {
+    "id": "GENESIS_V1",
+    "config": {
+      "block_size": 64,
+      "d_model": 32,
+      "dropout": 0.0,
+      "n_heads": 4,
+      "n_layers": 1,
+      "vocab_size": 280
+    },
+    "parameter_count": 23840,
+    "device": "cpu"
+  },
+  "training": {
+    "optimizer_steps": 600,
+    "best_validation_step": 250,
+    "best_validation_loss": 1.812883264878217,
+    "last_validation_loss": 1.8296465338232684,
+    "validation_metric": "validation_loss",
+    "selection_direction": "minimize",
+    "test_split_used_for_selection": false
+  },
+  "dataset": {
+    "manifest": {
+      "path": "data/experiments/m5_1_35_balanced_arithmetic_sft/dataset_manifest.json",
+      "bytes": 911,
+      "sha256": "9b4f42829d181e4b20353490f87d535a51ec9dcbe02f1d68370ab57049a95674"
+    },
+    "train": {
+      "path": "data/experiments/m5_1_35_balanced_arithmetic_sft/train.jsonl",
+      "bytes": 62797,
+      "sha256": "3d55420550b2129812edd2e7cec5979d042556ab668a28b9173dca4a111112f0"
+    },
+    "validation": {
+      "path": "data/experiments/m5_1_35_balanced_arithmetic_sft/validation.jsonl",
+      "bytes": 19506,
+      "sha256": "adcdae72cbc7f2783752f4ec71b87f3b432bd68ec7b52aa06781b3ba481ad902"
+    },
+    "test": {
+      "path": "data/experiments/m5_1_35_balanced_arithmetic_sft/test.jsonl",
+      "bytes": 18693,
+      "sha256": "134e1f0a0644e2e3e4f238dcbe6a7e423cc67201ca4a4079302e504ae10b87ae"
+    },
+    "manifest_license": "CC0-1.0"
+  },
+  "checkpoints": {
+    "base": {
+      "path": "artifacts/experiments/m5_1_34_compact_arithmetic_sft/genesis_sft.safetensors",
+      "bytes": 97208,
+      "sha256": "28d5683aec2daa9fa4f5c733ab3c981153737be107c13f1cd05082d95ee9f82d"
+    },
+    "best_validation_pt": {
+      "path": "artifacts/experiments/m5_1_35_balanced_arithmetic_sft/sft_run/genesis_sft_best_validation.pt",
+      "bytes": 102485,
+      "sha256": "9d71ccc393e015b0da41ba7bc259c421e5b12e6ea80c176ae9db91cd65dadb12"
+    },
+    "best_validation_safetensors": {
+      "path": "artifacts/experiments/m5_1_35_balanced_arithmetic_sft/sft_run/genesis_sft_best_validation.safetensors",
+      "bytes": 97208,
+      "sha256": "2d7afbe200b0cc342071b4df9d61c448e1350e9c58cc624280182cda55f97e62"
+    },
+    "final_pt": {
+      "path": "artifacts/experiments/m5_1_35_balanced_arithmetic_sft/sft_run/genesis_sft.pt",
+      "bytes": 102037,
+      "sha256": "8c450a201847c06f47b067382c033d54e359f51f695661f5ec991a88f04963a7"
+    },
+    "final_safetensors": {
+      "path": "artifacts/experiments/m5_1_35_balanced_arithmetic_sft/sft_run/genesis_sft.safetensors",
+      "bytes": 97208,
+      "sha256": "d40ef1a8097035ac438c5b5540f9dde21a2d386814fed2c76a943552a06687ea"
+    },
+    "resume_state": {
+      "path": "artifacts/experiments/m5_1_35_balanced_arithmetic_sft/sft_run/sft_training_state.pt",
+      "bytes": 325466,
+      "sha256": "e7177e50349da7a3e5b80159e631942b154eae8538b729a41e863637002c0108"
+    },
+    "best_record": {
+      "path": "artifacts/experiments/m5_1_35_balanced_arithmetic_sft/sft_run/best_validation.json",
+      "bytes": 531,
+      "sha256": "f0dbb730762825357d58d282cac00f0895a97dba2827b6689cab14f1dbaf6fc5"
+    }
+  },
+  "tensor_integrity": {
+    "safetensors_and_pt_state_equal": true,
+    "tensor_count": 19,
+    "parameter_count": 23840,
+    "verification": "Loaded safetensors model and torch checkpoint with weights_only=True; every state_dict tensor compared with torch.equal."
+  },
+  "generalization": {
+    "suite_sha256": "50e7cb10e518e2964e4330e022eaf5452e490d813b8a8ef5e46b0255007cd4c6",
+    "cases": 120,
+    "prior_unique_expressions": 2849,
+    "exact_overlap": 0,
+    "fresh_baseline_passed": 0,
+    "fresh_candidate_passed": 0,
+    "candidate_vs_baseline_ppl": {
+      "baseline": 482.3994714479343,
+      "candidate": 488.9076570752073
+    }
+  },
+  "production_checkpoint": false,
+  "production_training": false,
+  "live_teacher_calls": false,
+  "limitations": [
+    "Synthetic repository-generated CC0 arithmetic data only.",
+    "Exact expression decontamination does not detect paraphrase or semantic leakage.",
+    "No independent standardized math benchmark was run.",
+    "No general reasoning or intelligence improvement is established."
+  ]
+}

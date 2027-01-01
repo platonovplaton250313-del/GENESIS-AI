@@ -1,0 +1,86 @@
+{
+  "stage": "M5.1.34",
+  "status": "completed_research_only",
+  "created_utc": "2026-12-29T21:40:00+03:00",
+  "summary": {
+    "experiment": "M5.1.34",
+    "total_steps": 1600,
+    "train_examples": 963,
+    "validation_examples": 118,
+    "test_examples": 119,
+    "benchmark_cases": 119,
+    "min_prompt_tokens": 45,
+    "max_prompt_tokens": 49,
+    "block_size": 64,
+    "baseline_accuracy": 0.0,
+    "candidate_accuracy": 0.06722689075630252,
+    "baseline_perplexity": 2.3277070389885774,
+    "candidate_perplexity": 12.910163669076097,
+    "mcnemar_exact_two_sided_p": 0.0078125,
+    "operator_metrics": {
+      "-": {
+        "passed": 8,
+        "total": 40,
+        "accuracy": 0.2
+      },
+      "+": {
+        "passed": 0,
+        "total": 40,
+        "accuracy": 0.0
+      },
+      "*": {
+        "passed": 0,
+        "total": 39,
+        "accuracy": 0.0
+      }
+    },
+    "candidate_checkpoint_sha256": "28d5683aec2daa9fa4f5c733ab3c981153737be107c13f1cd05082d95ee9f82d",
+    "base_checkpoint_sha256": "fd316798edf3115af33aac132fdaf2902d2c35f6d91d8c20f42dfea65b4ccc7d"
+  },
+  "limitations": [
+    "Synthetic CC0 integer arithmetic only; no external or human-reviewed production corpus.",
+    "Operands are 0..19; test uses held-out operand groups but the same operand range.",
+    "This experiment measures exact answers on a small fixed task family, not broad mathematical reasoning.",
+    "The base checkpoint was previously trained on synthetic arithmetic text; the manifest records both pretraining and SFT sources.",
+    "No semantic contamination detector is present; provenance separation detects exact path/byte/normalized-document duplicates only."
+  ],
+  "production_training": false,
+  "production_checkpoint": false,
+  "live_teacher_calls": false,
+  "external_lighteval_runtime": "blocked_dependency_not_installed_dns_unavailable",
+  "verification": {
+    "unit_tests": {
+      "command": "PYTHONWARNINGS=error::ResourceWarning python -m unittest discover -s tests -v",
+      "passed": 141,
+      "failed": 0
+    },
+    "compileall": {
+      "command": "python -m compileall -q genesis_model experiments tests",
+      "passed": true
+    },
+    "checkpoint_round_trip": {
+      "safetensors_vs_pt_weights_equal": true,
+      "tensor_count": 19,
+      "parameter_count": 23840
+    },
+    "wheel": {
+      "version": "0.1.9",
+      "file": "genesis_ai_research-0.1.9-py3-none-any.whl",
+      "bytes": 139462,
+      "sha256": "80a1193421896c248a28d295ae988a545e986f4fddfec7be86a5fbf6ee686f2c",
+      "disposable_install": "passed",
+      "import_version": "0.1.9",
+      "entry_point_group": "lm_eval.models",
+      "entry_point": "genesis-native"
+    }
+  },
+  "checkpoint": {
+    "candidate_file": "artifacts/experiments/m5_1_34_compact_arithmetic_sft/genesis_sft.safetensors",
+    "candidate_sha256": "28d5683aec2daa9fa4f5c733ab3c981153737be107c13f1cd05082d95ee9f82d",
+    "candidate_bytes": 97208,
+    "training_state_file": "artifacts/experiments/m5_1_34_compact_arithmetic_sft/sft_training_state.pt",
+    "training_state_bytes": 325786,
+    "global_optimizer_step": 1600,
+    "promotion": "research_only_not_production"
+  }
+}

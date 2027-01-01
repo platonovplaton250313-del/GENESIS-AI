@@ -1,0 +1,77 @@
+{
+  "milestone": "M5.1.28-C",
+  "status": "native_eval_separation_complete_external_harness_blocked",
+  "verified_utc": "2026-12-29",
+  "native_suite": {
+    "path": "data/benchmark/independent_v1.jsonl",
+    "sha256": "3855eea9748efe0e1d68b6e3c2facb37cdc5ad531601cfcaa4fec7045752864b",
+    "cases": 12,
+    "categories": [
+      "math",
+      "logic",
+      "language",
+      "programming",
+      "instruction"
+    ],
+    "evaluation_only": true
+  },
+  "heldout_lm_text": {
+    "path": "data/benchmark/heldout_lm_v1.txt",
+    "sha256": "01fe0dd658e0040edd057dcbed44a3eeab2304986bc7a81aee43d65df0144c33",
+    "evaluation_only": true
+  },
+  "separation_guard": {
+    "implemented": true,
+    "checks": [
+      "resolved_path",
+      "raw_sha256",
+      "normalized_document_sha256"
+    ],
+    "cli_requires_training_manifest": true,
+    "report_comparison_requires_verified_separation": true,
+    "semantic_decontamination": false
+  },
+  "verification": {
+    "focused_benchmark_tests_passed": 11,
+    "unit_tests_passed": 96,
+    "unit_tests_failed": 0,
+    "compileall": "passed",
+    "native_benchmark_fixture_smoke": "passed_temporary_random_checkpoint_only",
+    "wheel_build": "passed",
+    "wheel_install_import_and_entrypoint_metadata": "passed",
+    "package_version": "0.1.1",
+    "cli_e2e_smoke": {
+      "status": "passed_pipeline_smoke_only",
+      "cases_completed": 12,
+      "training_separation": "passed",
+      "heldout_tokens": 389,
+      "temporary_model_deleted": true
+    }
+  },
+  "external_lm_eval": {
+    "installed": false,
+    "entrypoint_runtime_verified": false,
+    "reason": "DNS resolution failure for github.com and PyPI"
+  },
+  "training": {
+    "production_runs": 0,
+    "optimizer_steps": 0,
+    "weights_changed": false,
+    "retained_checkpoint_created": false
+  },
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "cuda_available": false
+  },
+  "next_task": "M5.1.28-B — External lm-evaluation-harness Runtime Validation",
+  "wheel": {
+    "filename": "genesis_ai_research-0.1.1-py3-none-any.whl",
+    "size_bytes": 126288,
+    "sha256": "a2de238ac6c04069ad8eaa15780955bdcac454d65fb1a103ca474b273ffb9a72",
+    "wheel_crc": "passed",
+    "installed_import_verified": true,
+    "entrypoint_metadata_verified": true,
+    "external_lm_eval_discovery_verified": false
+  }
+}

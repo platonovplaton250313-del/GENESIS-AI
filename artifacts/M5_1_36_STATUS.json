@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "milestone": "M5.1.36",
+  "status": "completed_research_only",
+  "source_recovery": {
+    "source_archive": "/mnt/data/GENESIS_AI_M5_1_35_20261229.zip",
+    "restored_files_before_changes": 313,
+    "prechange_tests": 150
+  },
+  "changes": {
+    "added": [
+      "genesis_model/tokenizer_diagnostics.py",
+      "experiments/run_m5_1_36_tokenizer_audit.py",
+      "tests/test_tokenizer_diagnostics.py",
+      "docs/M5_1_36_TOKENIZER_CONTEXT_DIAGNOSTIC.md"
+    ],
+    "updated": [
+      "DEVELOPMENT_STATE.md",
+      "NEXT_TASK.md",
+      "TASK_TRACKER.md",
+      "TEST_REPORT.md",
+      "MODEL_TRAINING_LOG.md",
+      "BENCHMARK_REPORT.md",
+      "OPEN_SOURCE_RESEARCH.md",
+      "INTEGRATION_REGISTRY.md",
+      "CHANGELOG.md",
+      "README.md",
+      "pyproject.toml",
+      "genesis_model/__init__.py"
+    ]
+  },
+  "tokenizer_diagnostic": {
+    "report": "artifacts/experiments/m5_1_36_tokenizer_audit/tokenizer_context_comparison.json",
+    "report_sha256": "23a7e60a8332b1a5b06edc3f84e428d6b35c222618fc81c6305f5f3506970e16",
+    "train_examples": 450,
+    "validation_examples": 135,
+    "test_examples": 135,
+    "fresh_eval_examples": 120,
+    "character": {
+      "vocab_size": 22,
+      "fresh_eval_encodable": 0,
+      "fresh_eval_oov": 120,
+      "unknown_characters": 6040,
+      "context_64_coverage": 0.0
+    },
+    "byte_bpe": {
+      "vocab_size": 384,
+      "fresh_eval_encodable": 120,
+      "fresh_eval_oov": 0,
+      "prompt_tokens_median": 111.0,
+      "prompt_tokens_min": 89,
+      "prompt_tokens_max": 117,
+      "context_64_coverage": 0.0,
+      "context_128_coverage": 1.0
+    },
+    "parameter_matched_v1": {
+      "block_size": 64,
+      "n_heads": 4,
+      "n_layers": 1,
+      "character_d_model": 52,
+      "character_parameters": 37804,
+      "byte_bpe_d_model": 40,
+      "byte_bpe_parameters": 37800,
+      "relative_parameter_difference": 0.00010581
+    }
+  },
+  "training": {
+    "optimizer_steps": 0,
+    "weights_changed": false,
+    "new_checkpoints": 0,
+    "model_accuracy_benchmark_run": false
+  },
+  "tests": {
+    "baseline": 150,
+    "targeted_new": 3,
+    "full_after_changes": 153,
+    "failures": 0,
+    "resource_warning_as_error": true,
+    "compileall": "passed"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "cuda_available": false
+  },
+  "package": {
+    "distribution": "genesis-ai-research",
+    "version": "0.1.11",
+    "wheel": "artifacts/wheelhouse/genesis_ai_research-0.1.11-py3-none-any.whl",
+    "bytes": 144874,
+    "sha256": "c0af2c9eca403a342fcb30f7e81cf127c2177c6de415cf0837bde0c31e511263",
+    "install_test": "passed in disposable target with --no-deps --no-index",
+    "module_import": "passed",
+    "module_version": "0.1.11",
+    "entry_point": {
+      "group": "lm_eval.models",
+      "name": "genesis-native",
+      "value": "genesis_model.lm_eval_adapter:GenesisLM"
+    },
+    "external_lm_eval_runtime": "not installed; entry-point metadata only"
+  },
+  "external": {
+    "suin_ai": "public product research only; no integration",
+    "mem0": "Apache-2.0 research candidate; not installed/integrated",
+    "microsoft_agensh": "MIT research candidate; not installed/integrated",
+    "lighteval": "not installed; external runtime remains blocked",
+    "teacher_api_calls": 0
+  },
+  "next": "M5.1.37 — broader licensed corpus and context-scaling readiness",
+  "archive_verification": {
+    "extracted_tests": "153 passed, 0 failed",
+    "manifest_files_verified": 325,
+    "manifest_errors": 0,
+    "compileall": "passed",
+    "archive_created": true
+  }
+}

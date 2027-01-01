@@ -1,0 +1,16 @@
+{
+  "distribution": "genesis-ai-research",
+  "version": "0.1.11",
+  "wheel": "artifacts/wheelhouse/genesis_ai_research-0.1.11-py3-none-any.whl",
+  "bytes": 144874,
+  "sha256": "c0af2c9eca403a342fcb30f7e81cf127c2177c6de415cf0837bde0c31e511263",
+  "install_test": "passed in disposable target with --no-deps --no-index",
+  "module_import": "passed",
+  "module_version": "0.1.11",
+  "entry_point": {
+    "group": "lm_eval.models",
+    "name": "genesis-native",
+    "value": "genesis_model.lm_eval_adapter:GenesisLM"
+  },
+  "external_lm_eval_runtime": "not installed; entry-point metadata only"
+}

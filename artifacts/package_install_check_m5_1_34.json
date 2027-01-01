@@ -1,0 +1,12 @@
+{
+  "module_version": "0.1.9",
+  "distribution_version": "0.1.9",
+  "entry_points": [
+    {
+      "name": "genesis-native",
+      "value": "genesis_model.lm_eval_adapter:GenesisLM",
+      "group": "lm_eval.models"
+    }
+  ],
+  "files_count": 72
+}

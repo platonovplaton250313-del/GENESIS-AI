@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "checked_utc": "2026-12-29T17:52:51.306677+00:00",
+  "python": "3.13.5",
+  "plugin_group": "lm_eval.models",
+  "plugin_alias": "genesis-native",
+  "expected_target": "genesis_model.lm_eval_adapter:GenesisLM",
+  "status": "blocked",
+  "reason": "lm-eval is not installed; external runtime discovery cannot be tested",
+  "harness_version": null,
+  "entry_point": {
+    "found": false,
+    "target_matches": false
+  },
+  "runtime_discovery": {
+    "attempted": false,
+    "passed": false
+  },
+  "model_contract": {
+    "passed": false,
+    "required_methods": [
+      "loglikelihood",
+      "loglikelihood_rolling",
+      "generate_until"
+    ]
+  }
+}

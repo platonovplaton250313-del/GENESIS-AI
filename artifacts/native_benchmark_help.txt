@@ -1,0 +1,22 @@
+usage: independent_benchmark.py [-h] --checkpoint CHECKPOINT
+                                --tokenizer TOKENIZER [--suite SUITE]
+                                [--device DEVICE]
+                                [--perplexity-text PERPLEXITY_TEXT]
+                                --training-manifest TRAINING_MANIFEST
+                                [--output OUTPUT]
+
+Run GENESIS independent task benchmark
+
+options:
+  -h, --help            show this help message and exit
+  --checkpoint CHECKPOINT
+  --tokenizer TOKENIZER
+  --suite SUITE
+  --device DEVICE
+  --perplexity-text PERPLEXITY_TEXT
+                        Separate held-out UTF-8 text file for next-token
+                        perplexity
+  --training-manifest TRAINING_MANIFEST
+                        Training manifest used to verify exact evaluation-data
+                        separation
+  --output OUTPUT

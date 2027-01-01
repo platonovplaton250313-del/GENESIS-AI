@@ -1,0 +1,1505 @@
+{
+  "benchmark_version": "1.2.0",
+  "suite_name": "compact_arithmetic_benchmark.jsonl",
+  "suite_sha256": "237467ee33e8d5285ca49a04e17be5385f9ff5f03094359f796962225865b0b5",
+  "checkpoint_sha256": "28d5683aec2daa9fa4f5c733ab3c981153737be107c13f1cd05082d95ee9f82d",
+  "tokenizer_sha256": "68b7a7d2e79babfd5e3f8e4554490f8d86fa1693fc73a1b4d292e495150b282d",
+  "device": "cpu",
+  "decoding": "greedy",
+  "case_count": 119,
+  "passed_cases": 8,
+  "pass_rate": 0.06722689075630252,
+  "sample_size": 119,
+  "confidence_interval_95": {
+    "lower": 0.03445575021955611,
+    "upper": 0.12706511587220667,
+    "method": "wilson_score_95"
+  },
+  "categories": {
+    "math": {
+      "passed": 8,
+      "total": 119,
+      "sample_size": 119,
+      "pass_rate": 0.06722689075630252,
+      "confidence_interval_95": {
+        "lower": 0.03445575021955611,
+        "upper": 0.12706511587220667,
+        "method": "wilson_score_95"
+      }
+    }
+  },
+  "generation_elapsed_seconds": 1.8935856400003104,
+  "elapsed_seconds": 2.085871938999844,
+  "perplexity": {
+    "text_sha256": "7d883c2a67c307bd1d74e9deaab49376c36c8cc003e93579186eb22320c6a20d",
+    "token_count": 2536,
+    "mean_negative_log_likelihood": 2.558014882475796,
+    "perplexity": 12.910163669076097,
+    "perplexity_overflow": false,
+    "context_window": 64,
+    "scoring": "causal next-token; every target token scored once"
+  },
+  "perplexity_input_sha256": "7d883c2a67c307bd1d74e9deaab49376c36c8cc003e93579186eb22320c6a20d",
+  "training_separation": {
+    "status": "passed",
+    "training_manifest_sha256": "e8960b14cff6dd081f7b67f8ca8e4d99d2aa91a39ac2cda603e94dc1db827b74",
+    "protected_splits": [
+      "train",
+      "validation"
+    ],
+    "evaluation_only_split": "test",
+    "evaluation_test_documents": 2,
+    "checked_files": [
+      {
+        "name": "compact_arithmetic_benchmark.jsonl",
+        "sha256": "237467ee33e8d5285ca49a04e17be5385f9ff5f03094359f796962225865b0b5",
+        "normalized_sha256": "3c13b63a5d9bfc438326b8ab2f86e6a9b9c7b9a0ddd2af6fdb04428b6046faf1"
+      },
+      {
+        "name": "independent_heldout.txt",
+        "sha256": "7d883c2a67c307bd1d74e9deaab49376c36c8cc003e93579186eb22320c6a20d",
+        "normalized_sha256": "80c99a4824ddd482d40744a9edeee8c09383c9c3cb303cec81b1974be243e525"
+      }
+    ],
+    "scope": "exact path, byte hash and normalized-document hash against train/validation documents; semantic overlap is not checked"
+  },
+  "training_manifest_sha256": "e8960b14cff6dd081f7b67f8ca8e4d99d2aa91a39ac2cda603e94dc1db827b74",
+  "results": [
+    {
+      "case_id": "compact-arith-0001",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0002",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0003",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0004",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0005",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0006",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-1",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0007",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "10",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0008",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0009",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0010",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0011",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": true,
+      "output": "-1",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0012",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0013",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0014",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": true,
+      "output": "-1",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0015",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0016",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0017",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0018",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0019",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "10",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0020",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": true,
+      "output": "-12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0021",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "10",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0022",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "10",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0023",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0024",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0025",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0026",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0027",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0028",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0029",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0030",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0031",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0032",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0033",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0034",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0035",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": true,
+      "output": "-1",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0036",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0037",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-1",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0038",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": true,
+      "output": "-1",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0039",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0040",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0041",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0042",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-1",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0043",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0044",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "10",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0045",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0046",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0047",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0048",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0049",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0050",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0051",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0052",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0053",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "1",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0054",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0055",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0056",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0057",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-1",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0058",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0059",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "1",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0060",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0061",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0062",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-1",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0063",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0064",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0065",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0066",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0067",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": true,
+      "output": "-12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0068",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0069",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0070",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-1",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0071",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0072",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-10",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0073",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0074",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0075",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0076",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0077",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0078",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0079",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0080",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0081",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0082",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0083",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0084",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0085",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0086",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0087",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0088",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0089",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "10",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0090",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0091",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0092",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0093",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0094",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": true,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0095",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0096",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0097",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "10",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0098",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0099",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-1",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0100",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0101",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0102",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0103",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "10",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0104",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0105",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "12",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0106",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": true,
+      "output": "-1",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0107",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0108",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0109",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0110",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0111",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0112",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0113",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "110",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0114",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0115",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-1",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0116",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-1",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0117",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "-1",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0118",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "11",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "compact-arith-0119",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "10",
+      "scoring_note": "normalized exact match",
+      "error": null
+    }
+  ],
+  "limitations": [
+    "Small GENESIS-authored benchmark; not a broad capability evaluation or certification.",
+    "Exact-answer and contains checks do not assess explanation quality.",
+    "Python scoring checks syntax only; generated code is parsed and never executed.",
+    "Perplexity uses a separate held-out UTF-8 text file and the current tokenizer.",
+    "A benchmark comparison requires the same suite, tokenizer, runtime, training manifest and held-out text hashes.",
+    "Wilson intervals are approximate binomial uncertainty summaries; the fixed small suite is not a random sample of all tasks."
+  ]
+}

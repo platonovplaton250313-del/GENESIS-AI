@@ -1,0 +1,54 @@
+{
+  "canonical_trainer": {
+    "canonical_package": "/mnt/data/genesis_ai_work/GENESIS_AI_RECOVERED_BUNDLE/genesis",
+    "canonical_package_present": false,
+    "compatibility_established": false,
+    "components": {
+      "checkpoint": [],
+      "model_core": [],
+      "readiness": [],
+      "trainer": []
+    },
+    "integration_performed": false,
+    "missing_components": [
+      "model_core",
+      "trainer",
+      "readiness",
+      "checkpoint"
+    ],
+    "note": "Source discovery is not an API compatibility proof. Inspect the located interfaces and run canonical regression tests before integration.",
+    "project_root": "/mnt/data/genesis_ai_work/GENESIS_AI_RECOVERED_BUNDLE",
+    "status": "blocked",
+    "training_started": false
+  },
+  "overall_compatibility_established": false,
+  "providers": {
+    "claude": {
+      "contract": "genesis.teacher.v1",
+      "healthcheck_invoked": false,
+      "issues": [],
+      "methods": {
+        "answer": true,
+        "healthcheck": true
+      },
+      "network_requests_made": false,
+      "provider": "claude",
+      "valid": true
+    },
+    "openai": {
+      "contract": "genesis.teacher.v1",
+      "healthcheck_invoked": false,
+      "issues": [],
+      "methods": {
+        "answer": true,
+        "healthcheck": true
+      },
+      "network_requests_made": false,
+      "provider": "openai",
+      "valid": true
+    }
+  },
+  "schema_version": 1,
+  "status": "blocked",
+  "training_authorized": false
+}

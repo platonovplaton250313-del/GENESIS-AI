@@ -1,0 +1,551 @@
+{
+  "benchmark_version": "1.2.0",
+  "suite_name": "independent_arithmetic_benchmark.jsonl",
+  "suite_sha256": "b824bbdf8d88ca14f1963a0d50424193e15ff089108a4288b126e73ceeb147fd",
+  "checkpoint_sha256": "ac96aee5b8bb82ab89240ea1d0a391dc6a1ecf8ef679c37f961ca61a055fe917",
+  "tokenizer_sha256": "68b7a7d2e79babfd5e3f8e4554490f8d86fa1693fc73a1b4d292e495150b282d",
+  "device": "cpu",
+  "decoding": "greedy",
+  "case_count": 40,
+  "passed_cases": 0,
+  "pass_rate": 0.0,
+  "sample_size": 40,
+  "confidence_interval_95": {
+    "lower": 0.0,
+    "upper": 0.08762160119728664,
+    "method": "wilson_score_95"
+  },
+  "categories": {
+    "math": {
+      "passed": 0,
+      "total": 40,
+      "sample_size": 40,
+      "pass_rate": 0.0,
+      "confidence_interval_95": {
+        "lower": 0.0,
+        "upper": 0.08762160119728664,
+        "method": "wilson_score_95"
+      }
+    }
+  },
+  "generation_elapsed_seconds": 0.2568296150002425,
+  "elapsed_seconds": 0.3425107430002754,
+  "perplexity": {
+    "text_sha256": "25f0e2521cd625b34cea289f9a79ea218582c2c8933eb621cf32584b2d99c801",
+    "token_count": 2563,
+    "mean_negative_log_likelihood": 5.645960263428258,
+    "perplexity": 283.14531981507986,
+    "perplexity_overflow": false,
+    "context_window": 64,
+    "scoring": "causal next-token; every target token scored once"
+  },
+  "perplexity_input_sha256": "25f0e2521cd625b34cea289f9a79ea218582c2c8933eb621cf32584b2d99c801",
+  "training_separation": {
+    "status": "passed",
+    "training_manifest_sha256": "b4d79633dc7ea2590778aafbc4ef04278fe53304216fcd7d4bf5ef55c2c2ca1f",
+    "checked_files": [
+      {
+        "name": "independent_arithmetic_benchmark.jsonl",
+        "sha256": "b824bbdf8d88ca14f1963a0d50424193e15ff089108a4288b126e73ceeb147fd",
+        "normalized_sha256": "f2de019236f937f58578de145b6b26e69368d61cf0de651f80bb73c807bc4616"
+      },
+      {
+        "name": "independent_heldout.txt",
+        "sha256": "25f0e2521cd625b34cea289f9a79ea218582c2c8933eb621cf32584b2d99c801",
+        "normalized_sha256": "72c3c84d96cbda197b8295127269d99ee1208c3bace81ae5ef08db7ef716b55c"
+      }
+    ],
+    "scope": "exact path, byte hash and normalized-document hash; semantic overlap is not checked"
+  },
+  "training_manifest_sha256": "b4d79633dc7ea2590778aafbc4ef04278fe53304216fcd7d4bf5ef55c2c2ca1f",
+  "results": [
+    {
+      "case_id": "arith-heldout-001",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": �����������",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-002",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "�����\\\\\\\\\\\\\\",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-003",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "\\\\\\\\\\\\\\\\\\\\\\\\",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-004",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": �����������",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-005",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": �����������",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-006",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": �����������",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-007",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "\b\b\b\b\b\b\b\b\b\b\b\b",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-008",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": : : \\\\\\\\\\\\\\\\\\",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-009",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "����ет�ет�ет�ет�ет�ет�ет�ет�ет",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-010",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": : : �������XX",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-011",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "\\\\\\\\\\\\\\\\\\\\\\\\",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-012",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": : hhhhhhhhhh",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-013",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": : hhhhhhhhhh",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-014",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "������������",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-015",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "���]]]]]]]]]",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-016",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "������������",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-017",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": : hhhhhhhhhh",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-018",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "\\\\\\\\\\\\\\\\\\\\\\\\",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-019",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": : : �������XX",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-020",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "�����\\\\\\\\\\\\\\",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-021",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "�������\u001b\u001b\u001b\u001b\u001b",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-022",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": : ����������",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-023",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": �����������",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-024",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": : \u000f\u000e\u000e\u000e\u000e\u000e\u000e\u000e\u000e\u000e",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-025",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": : \u000fQQQQQQQQQ",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-026",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": : ����������",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-027",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": : ����������",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-028",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "\\\\\\\\\\\\\\\\\\\\\\\\",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-029",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": : hhhhhhhhhh",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-030",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "������������",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-031",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "������������",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-032",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "������������",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-033",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": : hhhhhhhhhh",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-034",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": : : \\\\\\\\\\\\\\\\\\",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-035",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": �����������",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-036",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "�������\u001b\u001b���",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-037",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": : hhhhhhhhhh",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-038",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "\\\\\\\\\\\\\\\\\\\\\\\\",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-039",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": "�������\u001b\u001b\u001b\u001b\u001b",
+      "scoring_note": "normalized exact match",
+      "error": null
+    },
+    {
+      "case_id": "arith-heldout-040",
+      "category": "math",
+      "scorer": "exact",
+      "stop_sequences": [
+        "\n"
+      ],
+      "passed": false,
+      "output": ": : : �������XX",
+      "scoring_note": "normalized exact match",
+      "error": null
+    }
+  ],
+  "limitations": [
+    "Small GENESIS-authored benchmark; not a broad capability evaluation or certification.",
+    "Exact-answer and contains checks do not assess explanation quality.",
+    "Python scoring checks syntax only; generated code is parsed and never executed.",
+    "Perplexity uses a separate held-out UTF-8 text file and the current tokenizer.",
+    "A benchmark comparison requires the same suite, tokenizer, runtime, training manifest and held-out text hashes.",
+    "Wilson intervals are approximate binomial uncertainty summaries; the fixed small suite is not a random sample of all tasks."
+  ]
+}

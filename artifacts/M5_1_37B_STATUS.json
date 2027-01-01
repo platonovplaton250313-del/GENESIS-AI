@@ -1,0 +1,48 @@
+{
+  "milestone": "M5.1.37-B",
+  "status": "IMPLEMENTED_AND_UNIT_TESTED_ISOLATED",
+  "archive_recovered": {
+    "name": "GENESIS_AI_M5_1_37A_20261229.zip",
+    "sha256": "9ffe6410c392cebd41d17eee34a1993a21d6cf916762aac548aeb1eb17e2f4af",
+    "zip_entries": 333,
+    "crc": "passed"
+  },
+  "implementation": {
+    "module": "genesis_model/dataset_ingestion_gate.py",
+    "oasst1_adapter": true,
+    "source_evidence_hash_verification": true,
+    "bounded_sample_max_candidate_rows": 1000,
+    "bounded_sample_max_raw_oasst_messages": 2000,
+    "exact_and_near_duplicate_filter": true,
+    "deterministic_splits": "90/5/5",
+    "training_authorized": false
+  },
+  "tests": {
+    "targeted": "7 passed, 0 failed",
+    "full_suite": "162 passed, 0 failed",
+    "compileall": "passed"
+  },
+  "package": {
+    "version": "0.1.12",
+    "wheel": "artifacts/wheelhouse/genesis_ai_research-0.1.12-py3-none-any.whl",
+    "bytes": 148901,
+    "sha256": "38be09eb8127c23c27e18fcf5e154becac151bfa3c6d28d9456223db45790a26"
+  },
+  "data_ingestion": {
+    "dataset_downloads": 0,
+    "rows_imported": 0,
+    "training_steps": 0,
+    "weights_changed": false,
+    "checkpoints_created": 0
+  },
+  "limitations": [
+    "No immutable OASST1 commit SHA pinned locally",
+    "No local dataset card or licence bytes acquired",
+    "No actual OASST1 sample audited",
+    "Regex PII screen is not comprehensive",
+    "Near-duplicate heuristic is not semantic deduplication",
+    "Reviewer attestation does not authenticate identity or establish legal rights",
+    "No training authorization"
+  ],
+  "next": "M5.1.37-C \u2014 pin OASST1 source evidence and run a bounded local sample audit"
+}

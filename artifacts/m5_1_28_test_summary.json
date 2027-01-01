@@ -1,0 +1,18 @@
+{
+  "unit_tests_passed": 96,
+  "unit_tests_failed": 0,
+  "compileall": "passed",
+  "lm_eval_installed": false,
+  "cuda_available": false,
+  "torch": "2.10.0+cpu",
+  "python": "3.13.5",
+  "evaluation_training_separation_guard": "passed_unit_tests_and_cli_fixture_smoke",
+  "wheel_rebuild": "passed",
+  "wheel_build": "passed",
+  "wheel": "genesis_ai_research-0.1.1-py3-none-any.whl",
+  "wheel_size_bytes": 126288,
+  "wheel_sha256": "a2de238ac6c04069ad8eaa15780955bdcac454d65fb1a103ca474b273ffb9a72",
+  "wheel_install_import_and_entrypoint_metadata": "passed",
+  "focused_benchmark_tests_passed": 11,
+  "cli_e2e_smoke": "passed_temporary_random_checkpoint_and_manifest_only"
+}

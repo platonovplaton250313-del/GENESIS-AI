@@ -1,0 +1,33 @@
+{
+  "stage": "M5.1.34",
+  "status": "passed_research_artifacts",
+  "base_checkpoint": {
+    "path": "artifacts/experiments/m5_1_32_arithmetic/trained/genesis_transformer.safetensors",
+    "sha256": "fd316798edf3115af33aac132fdaf2902d2c35f6d91d8c20f42dfea65b4ccc7d",
+    "bytes": 97208
+  },
+  "candidate_checkpoint": {
+    "candidate_file": "artifacts/experiments/m5_1_34_compact_arithmetic_sft/genesis_sft.safetensors",
+    "candidate_sha256": "28d5683aec2daa9fa4f5c733ab3c981153737be107c13f1cd05082d95ee9f82d",
+    "candidate_bytes": 97208,
+    "training_state_file": "artifacts/experiments/m5_1_34_compact_arithmetic_sft/sft_training_state.pt",
+    "training_state_bytes": 325786,
+    "global_optimizer_step": 1600,
+    "promotion": "research_only_not_production"
+  },
+  "equivalence": {
+    "safetensors_and_pt_state_dicts_equal": true,
+    "tensor_count": 19,
+    "parameter_count": 23840
+  },
+  "resume_state": {
+    "path": "artifacts/experiments/m5_1_34_compact_arithmetic_sft/sft_training_state.pt",
+    "sha256": "d4a1d4a5486e0c316713a7fc38732877844e970520c338b3a4a55ed3da2d6bf7"
+  },
+  "production_approval": false,
+  "notes": [
+    "Synthetic research experiment only.",
+    "The checkpoint is loadable and matches the paired PyTorch .pt model tensors.",
+    "No production corpus, human review, or canonical readiness approval exists."
+  ]
+}
